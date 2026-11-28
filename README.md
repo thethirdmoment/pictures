@@ -51,3 +51,4 @@ everything a reader needs is in the article.
 | 044 | [What an Oil Storage Tank Is Worth When the Curve Is in Contango](https://thethirdmoment.medium.com/what-an-oil-storage-tank-is-worth-when-the-curve-is-in-contango-ffe14fa7704e) |
 | 045 | [How an ADR Arbitrage Desk Trades One Company in Two Markets](https://thethirdmoment.medium.com/how-an-adr-arbitrage-desk-trades-one-company-in-two-markets-b5ca160af67e) |
 | 046 | [How an XVA Desk Prices the Chance a Client Defaults](https://thethirdmoment.medium.com/how-an-xva-desk-prices-the-chance-a-client-defaults-7541fd666bde) |
+| 047 | [What Alternative Data Is Worth When Every Fund Buys It](https://thethirdmoment.medium.com/what-alternative-data-is-worth-when-every-fund-buys-it-702b0b86d08e) |
