@@ -55,3 +55,4 @@ everything a reader needs is in the article.
 | 047 | [What Alternative Data Is Worth When Every Fund Buys It](https://thethirdmoment.medium.com/what-alternative-data-is-worth-when-every-fund-buys-it-702b0b86d08e) |
 | 048 | [Why a Mortgage Bond Gains Less Than It Loses](https://thethirdmoment.medium.com/why-a-mortgage-bond-gains-less-than-it-loses-f2b2613d7ebc) |
 | 049 | [How a Block Trader Prices a Bid for Half a Million Shares](https://thethirdmoment.medium.com/how-a-block-trader-prices-a-bid-for-half-a-million-shares-dd60932c0a5a) |
+| 050 | [How an FX Options Desk Builds a Smile From Three Numbers](https://thethirdmoment.medium.com/how-an-fx-options-desk-builds-a-smile-from-three-numbers-36648a155ff3) |
