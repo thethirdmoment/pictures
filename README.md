@@ -46,6 +46,7 @@ everything a reader needs is in the article.
 | 038 | [How a Strip of Futures Turns Into the Odds of a Rate Cut](https://thethirdmoment.medium.com/how-a-strip-of-futures-turns-into-the-odds-of-a-rate-cut-f479e2b2ae1e) |
 | 039 | [How One Price Drop Turns Into a Cascade of Liquidations](https://thethirdmoment.medium.com/how-one-price-drop-turns-into-a-cascade-of-liquidations-650efbe234e8) |
 | 040 | [Which Bond Ends Up Owning a Bankrupt Company](https://thethirdmoment.medium.com/which-bond-ends-up-owning-a-bankrupt-company-4d93048c493f) |
+| 041 | [What It Costs to Borrow a Stock You Want to Short](https://thethirdmoment.medium.com/what-it-costs-to-borrow-a-stock-you-want-to-short-7cf77747f105) |
 | 042 | [Risk Parity, Leverage and the Year Stocks and Bonds Fall Together](https://thethirdmoment.medium.com/risk-parity-leverage-and-the-year-stocks-and-bonds-fall-together-0f2bc770d59d) |
 | 043 | [How Often to Hedge an Option on Its Last Trading Day](https://thethirdmoment.medium.com/how-often-to-hedge-an-option-on-its-last-trading-day-8911e73280fb) |
 | 044 | [What an Oil Storage Tank Is Worth When the Curve Is in Contango](https://thethirdmoment.medium.com/what-an-oil-storage-tank-is-worth-when-the-curve-is-in-contango-ffe14fa7704e) |
