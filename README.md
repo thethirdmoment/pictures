@@ -56,3 +56,4 @@ everything a reader needs is in the article.
 | 048 | [Why a Mortgage Bond Gains Less Than It Loses](https://thethirdmoment.medium.com/why-a-mortgage-bond-gains-less-than-it-loses-f2b2613d7ebc) |
 | 049 | [How a Block Trader Prices a Bid for Half a Million Shares](https://thethirdmoment.medium.com/how-a-block-trader-prices-a-bid-for-half-a-million-shares-dd60932c0a5a) |
 | 050 | [How an FX Options Desk Builds a Smile From Three Numbers](https://thethirdmoment.medium.com/how-an-fx-options-desk-builds-a-smile-from-three-numbers-36648a155ff3) |
+| 051 | [How Fast a Broken Trading Algorithm Loses Money](https://thethirdmoment.medium.com/how-fast-a-broken-trading-algorithm-loses-money-b117f579fbe3) |
