@@ -60,3 +60,4 @@ everything a reader needs is in the article.
 | 052 | [Why the Senior Tranche Looks Safe Until Defaults Cluster](https://thethirdmoment.medium.com/why-the-senior-tranche-looks-safe-until-defaults-cluster-b1fdccf1c033) |
 | 053 | [How the Weather Forecast Moves the Price of Natural Gas](https://thethirdmoment.medium.com/how-the-weather-forecast-moves-the-price-of-natural-gas-e5a8a350c715) |
 | 054 | [How Much of a Stock Picker's Return Is Skill](https://thethirdmoment.medium.com/how-much-of-a-stock-pickers-return-is-skill-764e86a01911) |
+| 055 | [What Selling Volatility Futures Pays, and the Days That Take It Back](https://thethirdmoment.medium.com/what-selling-volatility-futures-pays-and-the-days-that-take-it-back-b7ce7cbd8fa6) |
