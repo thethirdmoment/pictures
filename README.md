@@ -64,3 +64,4 @@ everything a reader needs is in the article.
 | 056 | [What the Right to End a Share Buyback Early Is Worth to the Bank](https://thethirdmoment.medium.com/what-the-right-to-end-a-share-buyback-early-is-worth-to-the-bank-7238db92a2c5) |
 | 057 | [What Keeps a Stablecoin at One Dollar When Redemption Slows](https://thethirdmoment.medium.com/what-keeps-a-stablecoin-at-one-dollar-when-redemption-slows-95c63d0eafa6) |
 | 058 | [How an Inflation-Linked Bond Trader Reads Breakeven Carry](https://thethirdmoment.medium.com/how-an-inflation-linked-bond-trader-reads-breakeven-carry-edd2de58b086) |
+| 059 | [How One Fund's Forced Selling Spreads Through a Crowded Trade](https://thethirdmoment.medium.com/how-one-funds-forced-selling-spreads-through-a-crowded-trade-39bfb4450184) |
