@@ -61,3 +61,4 @@ everything a reader needs is in the article.
 | 053 | [How the Weather Forecast Moves the Price of Natural Gas](https://thethirdmoment.medium.com/how-the-weather-forecast-moves-the-price-of-natural-gas-e5a8a350c715) |
 | 054 | [How Much of a Stock Picker's Return Is Skill](https://thethirdmoment.medium.com/how-much-of-a-stock-pickers-return-is-skill-764e86a01911) |
 | 055 | [What Selling Volatility Futures Pays, and the Days That Take It Back](https://thethirdmoment.medium.com/what-selling-volatility-futures-pays-and-the-days-that-take-it-back-b7ce7cbd8fa6) |
+| 056 | [What the Right to End a Share Buyback Early Is Worth to the Bank](https://thethirdmoment.medium.com/what-the-right-to-end-a-share-buyback-early-is-worth-to-the-bank-7238db92a2c5) |
