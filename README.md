@@ -65,3 +65,4 @@ everything a reader needs is in the article.
 | 057 | [What Keeps a Stablecoin at One Dollar When Redemption Slows](https://thethirdmoment.medium.com/what-keeps-a-stablecoin-at-one-dollar-when-redemption-slows-95c63d0eafa6) |
 | 058 | [How an Inflation-Linked Bond Trader Reads Breakeven Carry](https://thethirdmoment.medium.com/how-an-inflation-linked-bond-trader-reads-breakeven-carry-edd2de58b086) |
 | 059 | [How One Fund's Forced Selling Spreads Through a Crowded Trade](https://thethirdmoment.medium.com/how-one-funds-forced-selling-spreads-through-a-crowded-trade-39bfb4450184) |
+| 060 | [Hedging a Barrier Option Where Its Delta Explodes](https://thethirdmoment.medium.com/hedging-a-barrier-option-where-its-delta-explodes-5b6e4da9b442) |
