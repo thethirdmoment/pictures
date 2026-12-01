@@ -69,3 +69,4 @@ everything a reader needs is in the article.
 | 061 | [Who Loses When a Leveraged Fund's Brokers Race to Sell](https://thethirdmoment.medium.com/who-loses-when-a-leveraged-funds-brokers-race-to-sell-b440f221b079) |
 | 062 | [How a Currency Carry Trade Earns Slowly and Loses Fast](https://thethirdmoment.medium.com/how-a-currency-carry-trade-earns-slowly-and-loses-fast-2e96fa8c9753) |
 | 063 | [Where a Smart Order Router Sends Each Share of a Stock Order](https://thethirdmoment.medium.com/where-a-smart-order-router-sends-each-share-of-a-stock-order-fc723b16200d) |
+| 064 | [Why Rates Traders Quote Volatility in Basis Points](https://thethirdmoment.medium.com/why-rates-traders-quote-volatility-in-basis-points-a87df2ad04ef) |
