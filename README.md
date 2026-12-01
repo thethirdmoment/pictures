@@ -67,3 +67,4 @@ everything a reader needs is in the article.
 | 059 | [How One Fund's Forced Selling Spreads Through a Crowded Trade](https://thethirdmoment.medium.com/how-one-funds-forced-selling-spreads-through-a-crowded-trade-39bfb4450184) |
 | 060 | [Hedging a Barrier Option Where Its Delta Explodes](https://thethirdmoment.medium.com/hedging-a-barrier-option-where-its-delta-explodes-5b6e4da9b442) |
 | 061 | [Who Loses When a Leveraged Fund's Brokers Race to Sell](https://thethirdmoment.medium.com/who-loses-when-a-leveraged-funds-brokers-race-to-sell-b440f221b079) |
+| 062 | [How a Currency Carry Trade Earns Slowly and Loses Fast](https://thethirdmoment.medium.com/how-a-currency-carry-trade-earns-slowly-and-loses-fast-2e96fa8c9753) |
