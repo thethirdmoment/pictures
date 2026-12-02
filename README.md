@@ -73,3 +73,4 @@ everything a reader needs is in the article.
 | 065 | [How a Platform Decides Which Manager Gets More Capital](https://thethirdmoment.medium.com/how-a-platform-decides-which-manager-gets-more-capital-8c3c03a1329a) |
 | 067 | [How a Treasury Dealer Bids at Auction](https://thethirdmoment.medium.com/how-a-treasury-dealer-bids-at-auction-034dd8b4b6ef) |
 | 068 | [How a Volatility Desk Measures How Much a Stock Moved](https://thethirdmoment.medium.com/how-a-volatility-desk-measures-how-much-a-stock-moved-eefeecd19a38) |
+| 069 | [Who Pays When a Bond Fund Sells Bonds to Meet Redemptions](https://thethirdmoment.medium.com/who-pays-when-a-bond-fund-sells-bonds-to-meet-redemptions-35efcc958e98) |
