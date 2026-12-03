@@ -75,3 +75,4 @@ everything a reader needs is in the article.
 | 068 | [How a Volatility Desk Measures How Much a Stock Moved](https://thethirdmoment.medium.com/how-a-volatility-desk-measures-how-much-a-stock-moved-eefeecd19a38) |
 | 069 | [Who Pays When a Bond Fund Sells Bonds to Meet Redemptions](https://thethirdmoment.medium.com/who-pays-when-a-bond-fund-sells-bonds-to-meet-redemptions-35efcc958e98) |
 | 070 | [Why Twelve Catastrophe Bonds Can Behave Like One](https://thethirdmoment.medium.com/why-twelve-catastrophe-bonds-can-behave-like-one-61894c2baf9c) |
+| 071 | [Who Pays When a Stock Joins an Index](https://thethirdmoment.medium.com/who-pays-when-a-stock-joins-an-index-668373f40ac8) |
