@@ -78,3 +78,4 @@ everything a reader needs is in the article.
 | 070 | [Why Twelve Catastrophe Bonds Can Behave Like One](https://thethirdmoment.medium.com/why-twelve-catastrophe-bonds-can-behave-like-one-61894c2baf9c) |
 | 071 | [Who Pays When a Stock Joins an Index](https://thethirdmoment.medium.com/who-pays-when-a-stock-joins-an-index-668373f40ac8) |
 | 073 | [Where a Swap Dealer's Risk Sits Along the Yield Curve](https://thethirdmoment.medium.com/where-a-swap-dealers-risk-sits-along-the-yield-curve-681b6a426f5f) |
+| 075 | [How a Crypto Basis Trader Earns Funding, and When It Stops Paying](https://thethirdmoment.medium.com/how-a-crypto-basis-trader-earns-funding-and-when-it-stops-paying-fdaf0816ffd4) |
