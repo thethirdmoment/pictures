@@ -79,3 +79,4 @@ everything a reader needs is in the article.
 | 071 | [Who Pays When a Stock Joins an Index](https://thethirdmoment.medium.com/who-pays-when-a-stock-joins-an-index-668373f40ac8) |
 | 073 | [Where a Swap Dealer's Risk Sits Along the Yield Curve](https://thethirdmoment.medium.com/where-a-swap-dealers-risk-sits-along-the-yield-curve-681b6a426f5f) |
 | 075 | [How a Crypto Basis Trader Earns Funding, and When It Stops Paying](https://thethirdmoment.medium.com/how-a-crypto-basis-trader-earns-funding-and-when-it-stops-paying-fdaf0816ffd4) |
+| 076 | [How a Bank Tests Whether Its Risk Model Can Be Trusted](https://thethirdmoment.medium.com/how-a-bank-tests-whether-its-risk-model-can-be-trusted-c3809521ce8a) |
