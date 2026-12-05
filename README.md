@@ -86,3 +86,4 @@ everything a reader needs is in the article.
 | 079 | [How an LNG Cargo Trader Values the Right to Choose the Port](https://thethirdmoment.medium.com/how-an-lng-cargo-trader-values-the-right-to-choose-the-port-5f46f56b2194) |
 | 080 | [How SPAC Arbitrage Buys a Cash Floor and Keeps the Warrants](https://thethirdmoment.medium.com/how-spac-arbitrage-buys-a-cash-floor-and-keeps-the-warrants-9b526f4e022a) |
 | 081 | [How a Bank Treasurer Manages Interest Rate Risk](https://thethirdmoment.medium.com/how-a-bank-treasurer-manages-interest-rate-risk-0fd88f1d57f4) |
+| 082 | [How a Carbon Allowance Trader Prices the Right to Emit a Tonne](https://thethirdmoment.medium.com/how-a-carbon-allowance-trader-prices-the-right-to-emit-a-tonne-41fec9a372d4) |
