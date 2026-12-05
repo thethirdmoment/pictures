@@ -80,3 +80,4 @@ everything a reader needs is in the article.
 | 073 | [Where a Swap Dealer's Risk Sits Along the Yield Curve](https://thethirdmoment.medium.com/where-a-swap-dealers-risk-sits-along-the-yield-curve-681b6a426f5f) |
 | 075 | [How a Crypto Basis Trader Earns Funding, and When It Stops Paying](https://thethirdmoment.medium.com/how-a-crypto-basis-trader-earns-funding-and-when-it-stops-paying-fdaf0816ffd4) |
 | 076 | [How a Bank Tests Whether Its Risk Model Can Be Trusted](https://thethirdmoment.medium.com/how-a-bank-tests-whether-its-risk-model-can-be-trusted-c3809521ce8a) |
+| 077 | [How a Clearing House Sets Margin Without Deepening a Crisis](https://thethirdmoment.medium.com/how-a-clearing-house-sets-margin-without-deepening-a-crisis-f83a8756d33a) |
