@@ -82,3 +82,4 @@ everything a reader needs is in the article.
 | 076 | [How a Bank Tests Whether Its Risk Model Can Be Trusted](https://thethirdmoment.medium.com/how-a-bank-tests-whether-its-risk-model-can-be-trusted-c3809521ce8a) |
 | 077 | [How a Clearing House Sets Margin Without Deepening a Crisis](https://thethirdmoment.medium.com/how-a-clearing-house-sets-margin-without-deepening-a-crisis-f83a8756d33a) |
 | 078 | [How a Pension Hedge Runs Out of Cash When Rates Jump](https://thethirdmoment.medium.com/how-a-pension-hedge-runs-out-of-cash-when-rates-jump-a77b68e95a82) |
+| 079 | [How an LNG Cargo Trader Values the Right to Choose the Port](https://thethirdmoment.medium.com/how-an-lng-cargo-trader-values-the-right-to-choose-the-port-5f46f56b2194) |
