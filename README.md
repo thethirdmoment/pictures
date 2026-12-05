@@ -78,6 +78,7 @@ everything a reader needs is in the article.
 | 070 | [Why Twelve Catastrophe Bonds Can Behave Like One](https://thethirdmoment.medium.com/why-twelve-catastrophe-bonds-can-behave-like-one-61894c2baf9c) |
 | 071 | [Who Pays When a Stock Joins an Index](https://thethirdmoment.medium.com/who-pays-when-a-stock-joins-an-index-668373f40ac8) |
 | 073 | [Where a Swap Dealer's Risk Sits Along the Yield Curve](https://thethirdmoment.medium.com/where-a-swap-dealers-risk-sits-along-the-yield-curve-681b6a426f5f) |
+| 074 | [How a Bond Financing Desk Makes Money Lending Cash Against Collateral](https://thethirdmoment.medium.com/how-a-bond-financing-desk-makes-money-lending-cash-against-collateral-70f4d6d8698d) |
 | 075 | [How a Crypto Basis Trader Earns Funding, and When It Stops Paying](https://thethirdmoment.medium.com/how-a-crypto-basis-trader-earns-funding-and-when-it-stops-paying-fdaf0816ffd4) |
 | 076 | [How a Bank Tests Whether Its Risk Model Can Be Trusted](https://thethirdmoment.medium.com/how-a-bank-tests-whether-its-risk-model-can-be-trusted-c3809521ce8a) |
 | 077 | [How a Clearing House Sets Margin Without Deepening a Crisis](https://thethirdmoment.medium.com/how-a-clearing-house-sets-margin-without-deepening-a-crisis-f83a8756d33a) |
