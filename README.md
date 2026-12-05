@@ -81,3 +81,4 @@ everything a reader needs is in the article.
 | 075 | [How a Crypto Basis Trader Earns Funding, and When It Stops Paying](https://thethirdmoment.medium.com/how-a-crypto-basis-trader-earns-funding-and-when-it-stops-paying-fdaf0816ffd4) |
 | 076 | [How a Bank Tests Whether Its Risk Model Can Be Trusted](https://thethirdmoment.medium.com/how-a-bank-tests-whether-its-risk-model-can-be-trusted-c3809521ce8a) |
 | 077 | [How a Clearing House Sets Margin Without Deepening a Crisis](https://thethirdmoment.medium.com/how-a-clearing-house-sets-margin-without-deepening-a-crisis-f83a8756d33a) |
+| 078 | [How a Pension Hedge Runs Out of Cash When Rates Jump](https://thethirdmoment.medium.com/how-a-pension-hedge-runs-out-of-cash-when-rates-jump-a77b68e95a82) |
