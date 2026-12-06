@@ -89,3 +89,4 @@ everything a reader needs is in the article.
 | 082 | [How a Carbon Allowance Trader Prices the Right to Emit a Tonne](https://thethirdmoment.medium.com/how-a-carbon-allowance-trader-prices-the-right-to-emit-a-tonne-41fec9a372d4) |
 | 083 | [How a Grain Merchant Makes Money on the Basis](https://thethirdmoment.medium.com/how-a-grain-merchant-makes-money-on-the-basis-a99f95a22f0f) |
 | 084 | [Running a CLO and the Coverage Tests That Redirect the Cash](https://thethirdmoment.medium.com/running-a-clo-and-the-coverage-tests-that-redirect-the-cash-470ad6c0559f) |
+| 085 | [How a Direct Lending Fund Learns About Its Losses](https://thethirdmoment.medium.com/how-a-direct-lending-fund-learns-about-its-losses-4bd91b69a175) |
