@@ -90,3 +90,4 @@ everything a reader needs is in the article.
 | 083 | [How a Grain Merchant Makes Money on the Basis](https://thethirdmoment.medium.com/how-a-grain-merchant-makes-money-on-the-basis-a99f95a22f0f) |
 | 084 | [Running a CLO and the Coverage Tests That Redirect the Cash](https://thethirdmoment.medium.com/running-a-clo-and-the-coverage-tests-that-redirect-the-cash-470ad6c0559f) |
 | 085 | [How a Direct Lending Fund Learns About Its Losses](https://thethirdmoment.medium.com/how-a-direct-lending-fund-learns-about-its-losses-4bd91b69a175) |
+| 086 | [How an Insurer Hedges a Retirement Guarantee With Index Futures](https://thethirdmoment.medium.com/how-an-insurer-hedges-a-retirement-guarantee-with-index-futures-0442ef5bcab5) |
