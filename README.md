@@ -91,3 +91,4 @@ everything a reader needs is in the article.
 | 084 | [Running a CLO and the Coverage Tests That Redirect the Cash](https://thethirdmoment.medium.com/running-a-clo-and-the-coverage-tests-that-redirect-the-cash-470ad6c0559f) |
 | 085 | [How a Direct Lending Fund Learns About Its Losses](https://thethirdmoment.medium.com/how-a-direct-lending-fund-learns-about-its-losses-4bd91b69a175) |
 | 086 | [How an Insurer Hedges a Retirement Guarantee With Index Futures](https://thethirdmoment.medium.com/how-an-insurer-hedges-a-retirement-guarantee-with-index-futures-0442ef5bcab5) |
+| 087 | [How a Company Hedges Its Foreign Sales When the Forecast Is Wrong](https://thethirdmoment.medium.com/how-a-company-hedges-its-foreign-sales-when-the-forecast-is-wrong-2a3afc24a3b8) |
