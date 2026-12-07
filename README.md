@@ -95,3 +95,4 @@ everything a reader needs is in the article.
 | 088 | [Hedging a Ship's Earnings With Forward Freight Agreements](https://thethirdmoment.medium.com/hedging-a-ships-earnings-with-forward-freight-agreements-c90f910a081a) |
 | 089 | [Buying Funds for Less Than Their Holdings Are Worth](https://thethirdmoment.medium.com/buying-funds-for-less-than-their-holdings-are-worth-7a40cdabcef2) |
 | 090 | [Who Sets the Price of a Tax-Exempt Bond](https://thethirdmoment.medium.com/who-sets-the-price-of-a-tax-exempt-bond-aa418e561524) |
+| 091 | [What an Activist Investor Keeps of the Value It Creates](https://thethirdmoment.medium.com/what-an-activist-investor-keeps-of-the-value-it-creates-91e1e324eb9c) |
