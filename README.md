@@ -94,3 +94,4 @@ everything a reader needs is in the article.
 | 087 | [How a Company Hedges Its Foreign Sales When the Forecast Is Wrong](https://thethirdmoment.medium.com/how-a-company-hedges-its-foreign-sales-when-the-forecast-is-wrong-2a3afc24a3b8) |
 | 088 | [Hedging a Ship's Earnings With Forward Freight Agreements](https://thethirdmoment.medium.com/hedging-a-ships-earnings-with-forward-freight-agreements-c90f910a081a) |
 | 089 | [Buying Funds for Less Than Their Holdings Are Worth](https://thethirdmoment.medium.com/buying-funds-for-less-than-their-holdings-are-worth-7a40cdabcef2) |
+| 090 | [Who Sets the Price of a Tax-Exempt Bond](https://thethirdmoment.medium.com/who-sets-the-price-of-a-tax-exempt-bond-aa418e561524) |
