@@ -98,3 +98,4 @@ everything a reader needs is in the article.
 | 091 | [What an Activist Investor Keeps of the Value It Creates](https://thethirdmoment.medium.com/what-an-activist-investor-keeps-of-the-value-it-creates-91e1e324eb9c) |
 | 092 | [How a Transition Manager Moves a Pension Fund to a New Manager](https://thethirdmoment.medium.com/how-a-transition-manager-moves-a-pension-fund-to-a-new-manager-59144cbaae19) |
 | 093 | [Why Borrowing Dollars Through a Currency Swap Costs Extra](https://thethirdmoment.medium.com/why-borrowing-dollars-through-a-currency-swap-costs-extra-29881346f145) |
+| 094 | [How a Refinery Hedges Its Margin Instead of the Price of Oil](https://thethirdmoment.medium.com/how-a-refinery-hedges-its-margin-instead-of-the-price-of-oil-56a48d5720b1) |
