@@ -96,3 +96,4 @@ everything a reader needs is in the article.
 | 089 | [Buying Funds for Less Than Their Holdings Are Worth](https://thethirdmoment.medium.com/buying-funds-for-less-than-their-holdings-are-worth-7a40cdabcef2) |
 | 090 | [Who Sets the Price of a Tax-Exempt Bond](https://thethirdmoment.medium.com/who-sets-the-price-of-a-tax-exempt-bond-aa418e561524) |
 | 091 | [What an Activist Investor Keeps of the Value It Creates](https://thethirdmoment.medium.com/what-an-activist-investor-keeps-of-the-value-it-creates-91e1e324eb9c) |
+| 092 | [How a Transition Manager Moves a Pension Fund to a New Manager](https://thethirdmoment.medium.com/how-a-transition-manager-moves-a-pension-fund-to-a-new-manager-59144cbaae19) |
