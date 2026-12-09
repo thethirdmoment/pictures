@@ -101,3 +101,4 @@ everything a reader needs is in the article.
 | 094 | [How a Refinery Hedges Its Margin Instead of the Price of Oil](https://thethirdmoment.medium.com/how-a-refinery-hedges-its-margin-instead-of-the-price-of-oil-56a48d5720b1) |
 | 095 | [Who Gets Picked Off in a Midpoint Dark Pool](https://thethirdmoment.medium.com/who-gets-picked-off-in-a-midpoint-dark-pool-72fcbb3e48fd) |
 | 096 | [Lending to a Government in Dollars or in Its Own Currency](https://thethirdmoment.medium.com/lending-to-a-government-in-dollars-or-in-its-own-currency-344b70f344b8) |
+| 097 | [What a Discount Buys When You Purchase a Private Fund Stake](https://thethirdmoment.medium.com/what-a-discount-buys-when-you-purchase-a-private-fund-stake-254cdfa0d8ce) |
