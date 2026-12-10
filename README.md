@@ -103,3 +103,4 @@ everything a reader needs is in the article.
 | 096 | [Lending to a Government in Dollars or in Its Own Currency](https://thethirdmoment.medium.com/lending-to-a-government-in-dollars-or-in-its-own-currency-344b70f344b8) |
 | 097 | [What a Discount Buys When You Purchase a Private Fund Stake](https://thethirdmoment.medium.com/what-a-discount-buys-when-you-purchase-a-private-fund-stake-254cdfa0d8ce) |
 | 098 | [Why a Variance Swap's Strike Sits Above Realized Volatility](https://thethirdmoment.medium.com/why-a-variance-swaps-strike-sits-above-realized-volatility-092f9cc539cd) |
+| 103 | [How a Bank Fills Currency Orders at the 4 pm Fix](https://thethirdmoment.medium.com/how-a-bank-fills-currency-orders-at-the-4-pm-fix-6c547013f392) |
