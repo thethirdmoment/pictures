@@ -116,3 +116,4 @@ everything a reader needs is in the article.
 | 109 | [Building a Stock Risk Model From Too Little History](https://thethirdmoment.medium.com/building-a-stock-risk-model-from-too-little-history-44039be426d9) |
 | 110 | [How Closely a Bond Index Fund Can Track Without Holding Every Bond](https://thethirdmoment.medium.com/how-closely-a-bond-index-fund-can-track-without-holding-every-bond-7cd4eacfc860) |
 | 111 | [How On-Chain Arbitrage Searchers Bid Away Their Profit](https://thethirdmoment.medium.com/how-on-chain-arbitrage-searchers-bid-away-their-profit-2690d0293f13) |
+| 113 | [How a Short Seller Can Be Right and Still Lose Money](https://thethirdmoment.medium.com/how-a-short-seller-can-be-right-and-still-lose-money-2eb7fcf78a65) |
