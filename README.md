@@ -104,5 +104,6 @@ everything a reader needs is in the article.
 | 097 | [What a Discount Buys When You Purchase a Private Fund Stake](https://thethirdmoment.medium.com/what-a-discount-buys-when-you-purchase-a-private-fund-stake-254cdfa0d8ce) |
 | 098 | [Why a Variance Swap's Strike Sits Above Realized Volatility](https://thethirdmoment.medium.com/why-a-variance-swaps-strike-sits-above-realized-volatility-092f9cc539cd) |
 | 099 | [How a Money Market Fund Keeps Its Dollar a Share](https://thethirdmoment.medium.com/how-a-money-market-fund-keeps-its-dollar-a-share-c032e6d82ee9) |
+| 100 | [What a Grid Battery Earns When Every Cycle Wears It Out](https://thethirdmoment.medium.com/what-a-grid-battery-earns-when-every-cycle-wears-it-out-2bba2db0d8d5) |
 | 103 | [How a Bank Fills Currency Orders at the 4 pm Fix](https://thethirdmoment.medium.com/how-a-bank-fills-currency-orders-at-the-4-pm-fix-6c547013f392) |
 | 104 | [How a Bullion Bank Earns Interest on Gold](https://thethirdmoment.medium.com/how-a-bullion-bank-earns-interest-on-gold-70246e0af544) |
