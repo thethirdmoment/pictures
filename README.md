@@ -106,5 +106,6 @@ everything a reader needs is in the article.
 | 099 | [How a Money Market Fund Keeps Its Dollar a Share](https://thethirdmoment.medium.com/how-a-money-market-fund-keeps-its-dollar-a-share-c032e6d82ee9) |
 | 100 | [What a Grid Battery Earns When Every Cycle Wears It Out](https://thethirdmoment.medium.com/what-a-grid-battery-earns-when-every-cycle-wears-it-out-2bba2db0d8d5) |
 | 101 | [How a Hedge Fund Analyst Tells Skill From a Smooth Track Record](https://thethirdmoment.medium.com/how-a-hedge-fund-analyst-tells-skill-from-a-smooth-track-record-7dfeb4e9fb46) |
+| 102 | [Why a New Spin-Off Can Trade Cheap at First](https://thethirdmoment.medium.com/why-a-new-spin-off-can-trade-cheap-at-first-8a5850abb59d) |
 | 103 | [How a Bank Fills Currency Orders at the 4 pm Fix](https://thethirdmoment.medium.com/how-a-bank-fills-currency-orders-at-the-4-pm-fix-6c547013f392) |
 | 104 | [How a Bullion Bank Earns Interest on Gold](https://thethirdmoment.medium.com/how-a-bullion-bank-earns-interest-on-gold-70246e0af544) |
