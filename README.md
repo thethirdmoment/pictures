@@ -113,3 +113,4 @@ everything a reader needs is in the article.
 | 106 | [How Much of a High-Yield Spread a Bond Portfolio Keeps](https://thethirdmoment.medium.com/how-much-of-a-high-yield-spread-a-bond-portfolio-keeps-0d964cfcf540) |
 | 107 | [Building a Venture Portfolio When a Few Startups Pay for All the Rest](https://thethirdmoment.medium.com/building-a-venture-portfolio-when-a-few-startups-pay-for-all-the-rest-1317d7538661) |
 | 108 | [What It Costs a Commodity Index to Roll Its Futures](https://thethirdmoment.medium.com/what-it-costs-a-commodity-index-to-roll-its-futures-f65e35c74cd8) |
+| 109 | [Building a Stock Risk Model From Too Little History](https://thethirdmoment.medium.com/building-a-stock-risk-model-from-too-little-history-44039be426d9) |
