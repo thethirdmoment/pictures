@@ -118,3 +118,4 @@ everything a reader needs is in the article.
 | 111 | [How On-Chain Arbitrage Searchers Bid Away Their Profit](https://thethirdmoment.medium.com/how-on-chain-arbitrage-searchers-bid-away-their-profit-2690d0293f13) |
 | 113 | [How a Short Seller Can Be Right and Still Lose Money](https://thethirdmoment.medium.com/how-a-short-seller-can-be-right-and-still-lose-money-2eb7fcf78a65) |
 | 114 | [What a Wind Farm's Fixed Price Leaves the Buyer Holding](https://thethirdmoment.medium.com/what-a-wind-farms-fixed-price-leaves-the-buyer-holding-6eda94d1faf2) |
+| 115 | [How an Exchange's Tick and Fees Decide Who Provides Liquidity](https://thethirdmoment.medium.com/how-an-exchanges-tick-and-fees-decide-who-provides-liquidity-045325279889) |
