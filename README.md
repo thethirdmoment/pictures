@@ -109,3 +109,4 @@ everything a reader needs is in the article.
 | 102 | [Why a New Spin-Off Can Trade Cheap at First](https://thethirdmoment.medium.com/why-a-new-spin-off-can-trade-cheap-at-first-8a5850abb59d) |
 | 103 | [How a Bank Fills Currency Orders at the 4 pm Fix](https://thethirdmoment.medium.com/how-a-bank-fills-currency-orders-at-the-4-pm-fix-6c547013f392) |
 | 104 | [How a Bullion Bank Earns Interest on Gold](https://thethirdmoment.medium.com/how-a-bullion-bank-earns-interest-on-gold-70246e0af544) |
+| 105 | [How Surveillance Tells a Spoofer From a Market Maker](https://thethirdmoment.medium.com/how-surveillance-tells-a-spoofer-from-a-market-maker-94c989bcd6b1) |
