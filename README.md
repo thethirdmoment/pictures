@@ -112,3 +112,4 @@ everything a reader needs is in the article.
 | 105 | [How Surveillance Tells a Spoofer From a Market Maker](https://thethirdmoment.medium.com/how-surveillance-tells-a-spoofer-from-a-market-maker-94c989bcd6b1) |
 | 106 | [How Much of a High-Yield Spread a Bond Portfolio Keeps](https://thethirdmoment.medium.com/how-much-of-a-high-yield-spread-a-bond-portfolio-keeps-0d964cfcf540) |
 | 107 | [Building a Venture Portfolio When a Few Startups Pay for All the Rest](https://thethirdmoment.medium.com/building-a-venture-portfolio-when-a-few-startups-pay-for-all-the-rest-1317d7538661) |
+| 108 | [What It Costs a Commodity Index to Roll Its Futures](https://thethirdmoment.medium.com/what-it-costs-a-commodity-index-to-roll-its-futures-f65e35c74cd8) |
