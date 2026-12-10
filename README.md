@@ -111,3 +111,4 @@ everything a reader needs is in the article.
 | 104 | [How a Bullion Bank Earns Interest on Gold](https://thethirdmoment.medium.com/how-a-bullion-bank-earns-interest-on-gold-70246e0af544) |
 | 105 | [How Surveillance Tells a Spoofer From a Market Maker](https://thethirdmoment.medium.com/how-surveillance-tells-a-spoofer-from-a-market-maker-94c989bcd6b1) |
 | 106 | [How Much of a High-Yield Spread a Bond Portfolio Keeps](https://thethirdmoment.medium.com/how-much-of-a-high-yield-spread-a-bond-portfolio-keeps-0d964cfcf540) |
+| 107 | [Building a Venture Portfolio When a Few Startups Pay for All the Rest](https://thethirdmoment.medium.com/building-a-venture-portfolio-when-a-few-startups-pay-for-all-the-rest-1317d7538661) |
