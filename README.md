@@ -127,3 +127,4 @@ everything a reader needs is in the article.
 | 148 | [How Often Should an Options Trader Hedge?](https://thethirdmoment.medium.com/how-often-should-an-options-trader-hedge-a2266fafb5bb) |
 | 149 | [How a Bond Desk Finds Cheap Government Bonds](https://thethirdmoment.medium.com/how-a-bond-desk-finds-cheap-government-bonds-8c202be60f14) |
 | 150 | [Sticky Strike or Sticky Delta, and the Hedge an Index Desk Needs](https://thethirdmoment.medium.com/sticky-strike-or-sticky-delta-and-the-hedge-an-index-desk-needs-ae2a1967b70b) |
+| 152 | [Why Index Puts Cost More Than Their Hedge](https://thethirdmoment.medium.com/why-index-puts-cost-more-than-their-hedge-63361b1a81f9) |
