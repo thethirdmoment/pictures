@@ -122,3 +122,4 @@ everything a reader needs is in the article.
 | 116 | [Why a Credit Index Trades Away From Its Own Companies](https://thethirdmoment.medium.com/why-a-credit-index-trades-away-from-its-own-companies-142c27357930) |
 | 121 | [How Far to Tighten a New Bond Deal](https://thethirdmoment.medium.com/how-far-to-tighten-a-new-bond-deal-0080bcbc2285) |
 | 122 | [What an Options Desk Owns After a Close at the Strike](https://thethirdmoment.medium.com/what-an-options-desk-owns-after-a-close-at-the-strike-ef16ebd18e48) |
+| 123 | [Why a Government Bond Can Yield More Than a Swap](https://thethirdmoment.medium.com/why-a-government-bond-can-yield-more-than-a-swap-044cebbffa6d) |
