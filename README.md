@@ -120,3 +120,4 @@ everything a reader needs is in the article.
 | 114 | [What a Wind Farm's Fixed Price Leaves the Buyer Holding](https://thethirdmoment.medium.com/what-a-wind-farms-fixed-price-leaves-the-buyer-holding-6eda94d1faf2) |
 | 115 | [How an Exchange's Tick and Fees Decide Who Provides Liquidity](https://thethirdmoment.medium.com/how-an-exchanges-tick-and-fees-decide-who-provides-liquidity-045325279889) |
 | 116 | [Why a Credit Index Trades Away From Its Own Companies](https://thethirdmoment.medium.com/why-a-credit-index-trades-away-from-its-own-companies-142c27357930) |
+| 121 | [How Far to Tighten a New Bond Deal](https://thethirdmoment.medium.com/how-far-to-tighten-a-new-bond-deal-0080bcbc2285) |
