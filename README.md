@@ -125,3 +125,4 @@ everything a reader needs is in the article.
 | 123 | [Why a Government Bond Can Yield More Than a Swap](https://thethirdmoment.medium.com/why-a-government-bond-can-yield-more-than-a-swap-044cebbffa6d) |
 | 132 | [When the Cheapest Crude Oil Is Not the Cheapest to Run](https://thethirdmoment.medium.com/when-the-cheapest-crude-oil-is-not-the-cheapest-to-run-80c899562e09) |
 | 148 | [How Often Should an Options Trader Hedge?](https://thethirdmoment.medium.com/how-often-should-an-options-trader-hedge-a2266fafb5bb) |
+| 150 | [Sticky Strike or Sticky Delta, and the Hedge an Index Desk Needs](https://thethirdmoment.medium.com/sticky-strike-or-sticky-delta-and-the-hedge-an-index-desk-needs-ae2a1967b70b) |
