@@ -124,6 +124,7 @@ everything a reader needs is in the article.
 | 122 | [What an Options Desk Owns After a Close at the Strike](https://thethirdmoment.medium.com/what-an-options-desk-owns-after-a-close-at-the-strike-ef16ebd18e48) |
 | 123 | [Why a Government Bond Can Yield More Than a Swap](https://thethirdmoment.medium.com/why-a-government-bond-can-yield-more-than-a-swap-044cebbffa6d) |
 | 132 | [When the Cheapest Crude Oil Is Not the Cheapest to Run](https://thethirdmoment.medium.com/when-the-cheapest-crude-oil-is-not-the-cheapest-to-run-80c899562e09) |
+| 133 | [How Often Should a Factor Fund Rebalance?](https://thethirdmoment.medium.com/how-often-should-a-factor-fund-rebalance-86a38f18da9d) |
 | 148 | [How Often Should an Options Trader Hedge?](https://thethirdmoment.medium.com/how-often-should-an-options-trader-hedge-a2266fafb5bb) |
 | 149 | [How a Bond Desk Finds Cheap Government Bonds](https://thethirdmoment.medium.com/how-a-bond-desk-finds-cheap-government-bonds-8c202be60f14) |
 | 150 | [Sticky Strike or Sticky Delta, and the Hedge an Index Desk Needs](https://thethirdmoment.medium.com/sticky-strike-or-sticky-delta-and-the-hedge-an-index-desk-needs-ae2a1967b70b) |
