@@ -127,6 +127,7 @@ everything a reader needs is in the article.
 | 125 | [Why a New ETF Can Close Before Its Fee Pays Its Costs](https://thethirdmoment.medium.com/why-a-new-etf-can-close-before-its-fee-pays-its-costs-b15f3dbd730f) |
 | 127 | [Why One Bond Has Three Different Credit Spreads](https://thethirdmoment.medium.com/why-one-bond-has-three-different-credit-spreads-862d8d15e51e) |
 | 128 | [How Much of a Crude Arbitrage Margin Survives the Voyage](https://thethirdmoment.medium.com/how-much-of-a-crude-arbitrage-margin-survives-the-voyage-875b465c1da5) |
+| 130 | [What Put-Call Parity Says About the Cost of Borrowing a Stock](https://thethirdmoment.medium.com/what-put-call-parity-says-about-the-cost-of-borrowing-a-stock-1d70e9b7eac0) |
 | 132 | [When the Cheapest Crude Oil Is Not the Cheapest to Run](https://thethirdmoment.medium.com/when-the-cheapest-crude-oil-is-not-the-cheapest-to-run-80c899562e09) |
 | 133 | [How Often Should a Factor Fund Rebalance?](https://thethirdmoment.medium.com/how-often-should-a-factor-fund-rebalance-86a38f18da9d) |
 | 148 | [How Often Should an Options Trader Hedge?](https://thethirdmoment.medium.com/how-often-should-an-options-trader-hedge-a2266fafb5bb) |
