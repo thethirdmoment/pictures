@@ -130,6 +130,7 @@ everything a reader needs is in the article.
 | 130 | [What Put-Call Parity Says About the Cost of Borrowing a Stock](https://thethirdmoment.medium.com/what-put-call-parity-says-about-the-cost-of-borrowing-a-stock-1d70e9b7eac0) |
 | 132 | [When the Cheapest Crude Oil Is Not the Cheapest to Run](https://thethirdmoment.medium.com/when-the-cheapest-crude-oil-is-not-the-cheapest-to-run-80c899562e09) |
 | 133 | [How Often Should a Factor Fund Rebalance?](https://thethirdmoment.medium.com/how-often-should-a-factor-fund-rebalance-86a38f18da9d) |
+| 140 | [What a Ship's Scrubber Is Worth When the Fuel Spread Can Close](https://thethirdmoment.medium.com/what-a-ships-scrubber-is-worth-when-the-fuel-spread-can-close-df6ed68b7329) |
 | 148 | [How Often Should an Options Trader Hedge?](https://thethirdmoment.medium.com/how-often-should-an-options-trader-hedge-a2266fafb5bb) |
 | 149 | [How a Bond Desk Finds Cheap Government Bonds](https://thethirdmoment.medium.com/how-a-bond-desk-finds-cheap-government-bonds-8c202be60f14) |
 | 150 | [Sticky Strike or Sticky Delta, and the Hedge an Index Desk Needs](https://thethirdmoment.medium.com/sticky-strike-or-sticky-delta-and-the-hedge-an-index-desk-needs-ae2a1967b70b) |
