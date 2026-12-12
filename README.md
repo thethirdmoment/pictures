@@ -132,6 +132,7 @@ everything a reader needs is in the article.
 | 133 | [How Often Should a Factor Fund Rebalance?](https://thethirdmoment.medium.com/how-often-should-a-factor-fund-rebalance-86a38f18da9d) |
 | 140 | [What a Ship's Scrubber Is Worth When the Fuel Spread Can Close](https://thethirdmoment.medium.com/what-a-ships-scrubber-is-worth-when-the-fuel-spread-can-close-df6ed68b7329) |
 | 143 | [Why the Newest Bond Trades Rich, and What It Costs to Wait](https://thethirdmoment.medium.com/why-the-newest-bond-trades-rich-and-what-it-costs-to-wait-a4b40c57ee86) |
+| 147 | [How Much Should a University Endowment Spend Each Year](https://thethirdmoment.medium.com/how-much-should-a-university-endowment-spend-each-year-5a603ad7f5e1) |
 | 148 | [How Often Should an Options Trader Hedge?](https://thethirdmoment.medium.com/how-often-should-an-options-trader-hedge-a2266fafb5bb) |
 | 149 | [How a Bond Desk Finds Cheap Government Bonds](https://thethirdmoment.medium.com/how-a-bond-desk-finds-cheap-government-bonds-8c202be60f14) |
 | 150 | [Sticky Strike or Sticky Delta, and the Hedge an Index Desk Needs](https://thethirdmoment.medium.com/sticky-strike-or-sticky-delta-and-the-hedge-an-index-desk-needs-ae2a1967b70b) |
