@@ -136,6 +136,7 @@ everything a reader needs is in the article.
 | 148 | [How Often Should an Options Trader Hedge?](https://thethirdmoment.medium.com/how-often-should-an-options-trader-hedge-a2266fafb5bb) |
 | 149 | [How a Bond Desk Finds Cheap Government Bonds](https://thethirdmoment.medium.com/how-a-bond-desk-finds-cheap-government-bonds-8c202be60f14) |
 | 150 | [Sticky Strike or Sticky Delta, and the Hedge an Index Desk Needs](https://thethirdmoment.medium.com/sticky-strike-or-sticky-delta-and-the-hedge-an-index-desk-needs-ae2a1967b70b) |
+| 151 | [Why an Oil Exporter's Fund Should Own Fewer Oil Stocks](https://thethirdmoment.medium.com/why-an-oil-exporters-fund-should-own-fewer-oil-stocks-83f731a9c86c) |
 | 152 | [Why Index Puts Cost More Than Their Hedge](https://thethirdmoment.medium.com/why-index-puts-cost-more-than-their-hedge-63361b1a81f9) |
 | 153 | [How Option Dealers' Hedging Stretches or Shrinks Index Moves](https://thethirdmoment.medium.com/how-option-dealers-hedging-stretches-or-shrinks-index-moves-09d81ce9df3b) |
 | 154 | [Why Rate Futures Imply a Higher Rate Than the Forward](https://thethirdmoment.medium.com/why-rate-futures-imply-a-higher-rate-than-the-forward-499ea86f08ec) |
