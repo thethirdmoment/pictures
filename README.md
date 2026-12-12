@@ -125,6 +125,7 @@ everything a reader needs is in the article.
 | 122 | [What an Options Desk Owns After a Close at the Strike](https://thethirdmoment.medium.com/what-an-options-desk-owns-after-a-close-at-the-strike-ef16ebd18e48) |
 | 123 | [Why a Government Bond Can Yield More Than a Swap](https://thethirdmoment.medium.com/why-a-government-bond-can-yield-more-than-a-swap-044cebbffa6d) |
 | 125 | [Why a New ETF Can Close Before Its Fee Pays Its Costs](https://thethirdmoment.medium.com/why-a-new-etf-can-close-before-its-fee-pays-its-costs-b15f3dbd730f) |
+| 127 | [Why One Bond Has Three Different Credit Spreads](https://thethirdmoment.medium.com/why-one-bond-has-three-different-credit-spreads-862d8d15e51e) |
 | 132 | [When the Cheapest Crude Oil Is Not the Cheapest to Run](https://thethirdmoment.medium.com/when-the-cheapest-crude-oil-is-not-the-cheapest-to-run-80c899562e09) |
 | 133 | [How Often Should a Factor Fund Rebalance?](https://thethirdmoment.medium.com/how-often-should-a-factor-fund-rebalance-86a38f18da9d) |
 | 148 | [How Often Should an Options Trader Hedge?](https://thethirdmoment.medium.com/how-often-should-an-options-trader-hedge-a2266fafb5bb) |
