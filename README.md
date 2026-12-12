@@ -127,6 +127,7 @@ everything a reader needs is in the article.
 | 121 | [How Far to Tighten a New Bond Deal](https://thethirdmoment.medium.com/how-far-to-tighten-a-new-bond-deal-0080bcbc2285) |
 | 122 | [What an Options Desk Owns After a Close at the Strike](https://thethirdmoment.medium.com/what-an-options-desk-owns-after-a-close-at-the-strike-ef16ebd18e48) |
 | 123 | [Why a Government Bond Can Yield More Than a Swap](https://thethirdmoment.medium.com/why-a-government-bond-can-yield-more-than-a-swap-044cebbffa6d) |
+| 124 | [Why Heavy Sour Crude Trades at a Discount, and What Moves It](https://thethirdmoment.medium.com/why-heavy-sour-crude-trades-at-a-discount-and-what-moves-it-c7b4fd891b7f) |
 | 125 | [Why a New ETF Can Close Before Its Fee Pays Its Costs](https://thethirdmoment.medium.com/why-a-new-etf-can-close-before-its-fee-pays-its-costs-b15f3dbd730f) |
 | 127 | [Why One Bond Has Three Different Credit Spreads](https://thethirdmoment.medium.com/why-one-bond-has-three-different-credit-spreads-862d8d15e51e) |
 | 128 | [How Much of a Crude Arbitrage Margin Survives the Voyage](https://thethirdmoment.medium.com/how-much-of-a-crude-arbitrage-margin-survives-the-voyage-875b465c1da5) |
