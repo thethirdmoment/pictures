@@ -120,6 +120,7 @@ everything a reader needs is in the article.
 | 114 | [What a Wind Farm's Fixed Price Leaves the Buyer Holding](https://thethirdmoment.medium.com/what-a-wind-farms-fixed-price-leaves-the-buyer-holding-6eda94d1faf2) |
 | 115 | [How an Exchange's Tick and Fees Decide Who Provides Liquidity](https://thethirdmoment.medium.com/how-an-exchanges-tick-and-fees-decide-who-provides-liquidity-045325279889) |
 | 116 | [Why a Credit Index Trades Away From Its Own Companies](https://thethirdmoment.medium.com/why-a-credit-index-trades-away-from-its-own-companies-142c27357930) |
+| 117 | [How Much an Endowment Should Commit to Private Funds Each Year](https://thethirdmoment.medium.com/how-much-an-endowment-should-commit-to-private-funds-each-year-fcdebe41822e) |
 | 121 | [How Far to Tighten a New Bond Deal](https://thethirdmoment.medium.com/how-far-to-tighten-a-new-bond-deal-0080bcbc2285) |
 | 122 | [What an Options Desk Owns After a Close at the Strike](https://thethirdmoment.medium.com/what-an-options-desk-owns-after-a-close-at-the-strike-ef16ebd18e48) |
 | 123 | [Why a Government Bond Can Yield More Than a Swap](https://thethirdmoment.medium.com/why-a-government-bond-can-yield-more-than-a-swap-044cebbffa6d) |
