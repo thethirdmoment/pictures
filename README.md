@@ -152,3 +152,4 @@ everything a reader needs is in the article.
 | 155 | [How a Price Assessor Turns a Few Trades Into One Price](https://thethirdmoment.medium.com/how-a-price-assessor-turns-a-few-trades-into-one-price-6d0c6cb83352) |
 | 156 | [What Tax-Loss Harvesting Is Worth When the Tax Comes Due](https://thethirdmoment.medium.com/what-tax-loss-harvesting-is-worth-when-the-tax-comes-due-ec60ce1323b4) |
 | 157 | [How a Bank Hedges Ten-Year Volatility With One-Year Options](https://thethirdmoment.medium.com/how-a-bank-hedges-ten-year-volatility-with-one-year-options-1d141269f729) |
+| 158 | [What a Basis Swap Spread Pays For](https://thethirdmoment.medium.com/what-a-basis-swap-spread-pays-for-9c22a0c06d9b) |
