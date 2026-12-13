@@ -132,6 +132,7 @@ everything a reader needs is in the article.
 | 126 | [When to Exercise an American Call Before the Dividend](https://thethirdmoment.medium.com/when-to-exercise-an-american-call-before-the-dividend-2312bc062038) |
 | 127 | [Why One Bond Has Three Different Credit Spreads](https://thethirdmoment.medium.com/why-one-bond-has-three-different-credit-spreads-862d8d15e51e) |
 | 128 | [How Much of a Crude Arbitrage Margin Survives the Voyage](https://thethirdmoment.medium.com/how-much-of-a-crude-arbitrage-margin-survives-the-voyage-875b465c1da5) |
+| 129 | [Why an Index Fund Trails Its Index by More Than Its Fee](https://thethirdmoment.medium.com/why-an-index-fund-trails-its-index-by-more-than-its-fee-6826b74dc85a) |
 | 130 | [What Put-Call Parity Says About the Cost of Borrowing a Stock](https://thethirdmoment.medium.com/what-put-call-parity-says-about-the-cost-of-borrowing-a-stock-1d70e9b7eac0) |
 | 131 | [What a Bond Really Earns as It Rolls Down the Yield Curve](https://thethirdmoment.medium.com/what-a-bond-really-earns-as-it-rolls-down-the-yield-curve-1190411a2916) |
 | 132 | [When the Cheapest Crude Oil Is Not the Cheapest to Run](https://thethirdmoment.medium.com/when-the-cheapest-crude-oil-is-not-the-cheapest-to-run-80c899562e09) |
