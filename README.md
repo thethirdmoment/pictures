@@ -129,6 +129,7 @@ everything a reader needs is in the article.
 | 123 | [Why a Government Bond Can Yield More Than a Swap](https://thethirdmoment.medium.com/why-a-government-bond-can-yield-more-than-a-swap-044cebbffa6d) |
 | 124 | [Why Heavy Sour Crude Trades at a Discount, and What Moves It](https://thethirdmoment.medium.com/why-heavy-sour-crude-trades-at-a-discount-and-what-moves-it-c7b4fd891b7f) |
 | 125 | [Why a New ETF Can Close Before Its Fee Pays Its Costs](https://thethirdmoment.medium.com/why-a-new-etf-can-close-before-its-fee-pays-its-costs-b15f3dbd730f) |
+| 126 | [When to Exercise an American Call Before the Dividend](https://thethirdmoment.medium.com/when-to-exercise-an-american-call-before-the-dividend-2312bc062038) |
 | 127 | [Why One Bond Has Three Different Credit Spreads](https://thethirdmoment.medium.com/why-one-bond-has-three-different-credit-spreads-862d8d15e51e) |
 | 128 | [How Much of a Crude Arbitrage Margin Survives the Voyage](https://thethirdmoment.medium.com/how-much-of-a-crude-arbitrage-margin-survives-the-voyage-875b465c1da5) |
 | 130 | [What Put-Call Parity Says About the Cost of Borrowing a Stock](https://thethirdmoment.medium.com/what-put-call-parity-says-about-the-cost-of-borrowing-a-stock-1d70e9b7eac0) |
