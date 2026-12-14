@@ -154,3 +154,4 @@ everything a reader needs is in the article.
 | 157 | [How a Bank Hedges Ten-Year Volatility With One-Year Options](https://thethirdmoment.medium.com/how-a-bank-hedges-ten-year-volatility-with-one-year-options-1d141269f729) |
 | 158 | [What a Basis Swap Spread Pays For](https://thethirdmoment.medium.com/what-a-basis-swap-spread-pays-for-9c22a0c06d9b) |
 | 159 | [When Storing Crude on a Tanker Pays](https://thethirdmoment.medium.com/when-storing-crude-on-a-tanker-pays-9ad8a0207610) |
+| 160 | [When a Family's Fortune Is One Stock](https://thethirdmoment.medium.com/when-a-familys-fortune-is-one-stock-354bda2a9936) |
