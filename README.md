@@ -159,3 +159,4 @@ everything a reader needs is in the article.
 | 162 | [Four Swap Curves Through the Same Quotes](https://thethirdmoment.medium.com/four-swap-curves-through-the-same-quotes-89929b272c46) |
 | 163 | [What a Three-Way Collar Gives Up When Oil Prices Crash](https://thethirdmoment.medium.com/what-a-three-way-collar-gives-up-when-oil-prices-crash-02b8d3c999dd) |
 | 164 | [How Many Hedge Funds Does a Fund of Funds Need?](https://thethirdmoment.medium.com/how-many-hedge-funds-does-a-fund-of-funds-need-18a9485fa78b) |
+| 165 | [What a Correlation Spike Does to a Worst-of Note Book](https://thethirdmoment.medium.com/what-a-correlation-spike-does-to-a-worst-of-note-book-5ea09b7b5fed) |
