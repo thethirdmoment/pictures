@@ -164,3 +164,4 @@ everything a reader needs is in the article.
 | 168 | [What Firing Managers After Three Bad Years Does for a Pension Fund](https://thethirdmoment.medium.com/what-firing-managers-after-three-bad-years-does-for-a-pension-fund-390a90a339f6) |
 | 170 | [Why a Bermudan Swaption's Price Hangs on Mean Reversion](https://thethirdmoment.medium.com/why-a-bermudan-swaptions-price-hangs-on-mean-reversion-dbe96cc3889d) |
 | 171 | [How Much of a Royalty's Risk Lies in the Decline Curve](https://thethirdmoment.medium.com/how-much-of-a-royaltys-risk-lies-in-the-decline-curve-227799a5809a) |
+| 172 | [How Much Skill a Closet Index Fund's Fee Demands](https://thethirdmoment.medium.com/how-much-skill-a-closet-index-funds-fee-demands-88b4c2b1d36a) |
