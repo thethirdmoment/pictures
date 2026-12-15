@@ -167,3 +167,4 @@ everything a reader needs is in the article.
 | 172 | [How Much Skill a Closet Index Fund's Fee Demands](https://thethirdmoment.medium.com/how-much-skill-a-closet-index-funds-fee-demands-88b4c2b1d36a) |
 | 173 | [Why Options on a Volatility Index Are Priced Off Its Futures](https://thethirdmoment.medium.com/why-options-on-a-volatility-index-are-priced-off-its-futures-8f19798d2668) |
 | 175 | [What the Monthly Choice to Recover or Reject Ethane Is Worth](https://thethirdmoment.medium.com/what-the-monthly-choice-to-recover-or-reject-ethane-is-worth-c0523e9e4b6c) |
+| 176 | [How Hard to Lean on a Weak Valuation Signal](https://thethirdmoment.medium.com/how-hard-to-lean-on-a-weak-valuation-signal-4e7aa1604db2) |
