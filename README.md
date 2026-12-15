@@ -169,3 +169,4 @@ everything a reader needs is in the article.
 | 174 | [What a Callable Range Accrual Note's High Coupon Pays For](https://thethirdmoment.medium.com/what-a-callable-range-accrual-notes-high-coupon-pays-for-20ab288729e3) |
 | 175 | [What the Monthly Choice to Recover or Reject Ethane Is Worth](https://thethirdmoment.medium.com/what-the-monthly-choice-to-recover-or-reject-ethane-is-worth-c0523e9e4b6c) |
 | 176 | [How Hard to Lean on a Weak Valuation Signal](https://thethirdmoment.medium.com/how-hard-to-lean-on-a-weak-valuation-signal-4e7aa1604db2) |
+| 177 | [Pricing Options on a Stock Waiting for a Drug-Trial Result](https://thethirdmoment.medium.com/pricing-options-on-a-stock-waiting-for-a-drug-trial-result-ef02f44e4f6d) |
