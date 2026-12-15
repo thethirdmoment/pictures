@@ -161,6 +161,7 @@ everything a reader needs is in the article.
 | 164 | [How Many Hedge Funds Does a Fund of Funds Need?](https://thethirdmoment.medium.com/how-many-hedge-funds-does-a-fund-of-funds-need-18a9485fa78b) |
 | 165 | [What a Correlation Spike Does to a Worst-of Note Book](https://thethirdmoment.medium.com/what-a-correlation-spike-does-to-a-worst-of-note-book-5ea09b7b5fed) |
 | 166 | [Why a Coupon Paying the Swap Rate Is Worth More Than the Forward](https://thethirdmoment.medium.com/why-a-coupon-paying-the-swap-rate-is-worth-more-than-the-forward-352920b10919) |
+| 167 | [Why an Oil Producer Leaves a Profitable Well Undrilled](https://thethirdmoment.medium.com/why-an-oil-producer-leaves-a-profitable-well-undrilled-f6a07a594451) |
 | 168 | [What Firing Managers After Three Bad Years Does for a Pension Fund](https://thethirdmoment.medium.com/what-firing-managers-after-three-bad-years-does-for-a-pension-fund-390a90a339f6) |
 | 170 | [Why a Bermudan Swaption's Price Hangs on Mean Reversion](https://thethirdmoment.medium.com/why-a-bermudan-swaptions-price-hangs-on-mean-reversion-dbe96cc3889d) |
 | 171 | [How Much of a Royalty's Risk Lies in the Decline Curve](https://thethirdmoment.medium.com/how-much-of-a-royaltys-risk-lies-in-the-decline-curve-227799a5809a) |
