@@ -166,5 +166,6 @@ everything a reader needs is in the article.
 | 171 | [How Much of a Royalty's Risk Lies in the Decline Curve](https://thethirdmoment.medium.com/how-much-of-a-royaltys-risk-lies-in-the-decline-curve-227799a5809a) |
 | 172 | [How Much Skill a Closet Index Fund's Fee Demands](https://thethirdmoment.medium.com/how-much-skill-a-closet-index-funds-fee-demands-88b4c2b1d36a) |
 | 173 | [Why Options on a Volatility Index Are Priced Off Its Futures](https://thethirdmoment.medium.com/why-options-on-a-volatility-index-are-priced-off-its-futures-8f19798d2668) |
+| 174 | [What a Callable Range Accrual Note's High Coupon Pays For](https://thethirdmoment.medium.com/what-a-callable-range-accrual-notes-high-coupon-pays-for-20ab288729e3) |
 | 175 | [What the Monthly Choice to Recover or Reject Ethane Is Worth](https://thethirdmoment.medium.com/what-the-monthly-choice-to-recover-or-reject-ethane-is-worth-c0523e9e4b6c) |
 | 176 | [How Hard to Lean on a Weak Valuation Signal](https://thethirdmoment.medium.com/how-hard-to-lean-on-a-weak-valuation-signal-4e7aa1604db2) |
