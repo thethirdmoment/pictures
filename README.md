@@ -157,4 +157,5 @@ everything a reader needs is in the article.
 | 160 | [When a Family's Fortune Is One Stock](https://thethirdmoment.medium.com/when-a-familys-fortune-is-one-stock-354bda2a9936) |
 | 161 | [Two Models Fit the Same Options and Disagree on a Cliquet](https://thethirdmoment.medium.com/two-models-fit-the-same-options-and-disagree-on-a-cliquet-aedfc8f83710) |
 | 162 | [Four Swap Curves Through the Same Quotes](https://thethirdmoment.medium.com/four-swap-curves-through-the-same-quotes-89929b272c46) |
+| 163 | [What a Three-Way Collar Gives Up When Oil Prices Crash](https://thethirdmoment.medium.com/what-a-three-way-collar-gives-up-when-oil-prices-crash-02b8d3c999dd) |
 | 164 | [How Many Hedge Funds Does a Fund of Funds Need?](https://thethirdmoment.medium.com/how-many-hedge-funds-does-a-fund-of-funds-need-18a9485fa78b) |
