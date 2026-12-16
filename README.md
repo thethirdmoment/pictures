@@ -186,3 +186,4 @@ everything a reader needs is in the article.
 | 190 | [Pricing SSA Bonds Against Swaps and Government Bonds](https://thethirdmoment.medium.com/pricing-ssa-bonds-against-swaps-and-government-bonds-ad372ed98a1e) |
 | 191 | [Why Regional Gas Trades Far Below the Benchmark When the Pipe Is Full](https://thethirdmoment.medium.com/why-regional-gas-trades-far-below-the-benchmark-when-the-pipe-is-full-0cb54e1a6b70) |
 | 192 | [How Much a Retiree Can Spend Each Year Without Running Out](https://thethirdmoment.medium.com/how-much-a-retiree-can-spend-each-year-without-running-out-afca9b5467fe) |
+| 193 | [How a Risk Engine Computes Greeks for a Monte Carlo Price](https://thethirdmoment.medium.com/how-a-risk-engine-computes-greeks-for-a-monte-carlo-price-260cbc1db0d4) |
