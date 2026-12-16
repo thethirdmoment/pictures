@@ -182,3 +182,4 @@ everything a reader needs is in the article.
 | 186 | [Who Gains From the Seconds After a Government Bond Trade](https://thethirdmoment.medium.com/who-gains-from-the-seconds-after-a-government-bond-trade-886fd47fbe1b) |
 | 187 | [What a Gas Storage Lease Is Worth Beyond the Summer-Winter Spread](https://thethirdmoment.medium.com/what-a-gas-storage-lease-is-worth-beyond-the-summer-winter-spread-be4cef41ee34) |
 | 188 | [How a Stable Value Fund Keeps a Bond Loss Off Retirement Statements](https://thethirdmoment.medium.com/how-a-stable-value-fund-keeps-a-bond-loss-off-retirement-statements-ca8fdb3221e5) |
+| 189 | [Pricing American Options Fast or Exactly, and Where the Error Goes](https://thethirdmoment.medium.com/pricing-american-options-fast-or-exactly-and-where-the-error-goes-e39b438d45d8) |
