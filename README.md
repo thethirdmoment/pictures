@@ -176,3 +176,4 @@ everything a reader needs is in the article.
 | 180 | [Who Gets Credit for a Fund's Excess Return](https://thethirdmoment.medium.com/who-gets-credit-for-a-funds-excess-return-0358728636d5) |
 | 181 | [Sizing the Model Reserve on a Barrier Option](https://thethirdmoment.medium.com/sizing-the-model-reserve-on-a-barrier-option-a259df0002f6) |
 | 182 | [Quoting Forty Government Bonds and Hedging Them With Four Futures](https://thethirdmoment.medium.com/quoting-forty-government-bonds-and-hedging-them-with-four-futures-b15a2afa2b17) |
+| 183 | [What Rockets and Feathers Pricing Earns and Costs a Gas Station](https://thethirdmoment.medium.com/what-rockets-and-feathers-pricing-earns-and-costs-a-gas-station-16e279243f27) |
