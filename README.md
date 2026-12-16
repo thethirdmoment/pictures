@@ -175,3 +175,4 @@ everything a reader needs is in the article.
 | 179 | [Why a Cracker That Can Switch Feedstocks Is Worth More](https://thethirdmoment.medium.com/why-a-cracker-that-can-switch-feedstocks-is-worth-more-23e9628bf060) |
 | 180 | [Who Gets Credit for a Fund's Excess Return](https://thethirdmoment.medium.com/who-gets-credit-for-a-funds-excess-return-0358728636d5) |
 | 181 | [Sizing the Model Reserve on a Barrier Option](https://thethirdmoment.medium.com/sizing-the-model-reserve-on-a-barrier-option-a259df0002f6) |
+| 182 | [Quoting Forty Government Bonds and Hedging Them With Four Futures](https://thethirdmoment.medium.com/quoting-forty-government-bonds-and-hedging-them-with-four-futures-b15a2afa2b17) |
