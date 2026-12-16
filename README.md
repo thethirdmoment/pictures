@@ -172,3 +172,4 @@ everything a reader needs is in the article.
 | 176 | [How Hard to Lean on a Weak Valuation Signal](https://thethirdmoment.medium.com/how-hard-to-lean-on-a-weak-valuation-signal-4e7aa1604db2) |
 | 177 | [Pricing Options on a Stock Waiting for a Drug-Trial Result](https://thethirdmoment.medium.com/pricing-options-on-a-stock-waiting-for-a-drug-trial-result-ef02f44e4f6d) |
 | 178 | [A Rate Cap or a Swap for a Floating-Rate Property Loan](https://thethirdmoment.medium.com/a-rate-cap-or-a-swap-for-a-floating-rate-property-loan-961ba6ec272e) |
+| 179 | [Why a Cracker That Can Switch Feedstocks Is Worth More](https://thethirdmoment.medium.com/why-a-cracker-that-can-switch-feedstocks-is-worth-more-23e9628bf060) |
