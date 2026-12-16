@@ -177,3 +177,4 @@ everything a reader needs is in the article.
 | 181 | [Sizing the Model Reserve on a Barrier Option](https://thethirdmoment.medium.com/sizing-the-model-reserve-on-a-barrier-option-a259df0002f6) |
 | 182 | [Quoting Forty Government Bonds and Hedging Them With Four Futures](https://thethirdmoment.medium.com/quoting-forty-government-bonds-and-hedging-them-with-four-futures-b15a2afa2b17) |
 | 183 | [What Rockets and Feathers Pricing Earns and Costs a Gas Station](https://thethirdmoment.medium.com/what-rockets-and-feathers-pricing-earns-and-costs-a-gas-station-16e279243f27) |
+| 184 | [When to Rebalance a Portfolio, and When to Use Futures Instead](https://thethirdmoment.medium.com/when-to-rebalance-a-portfolio-and-when-to-use-futures-instead-681d62bf8d54) |
