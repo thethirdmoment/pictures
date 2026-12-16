@@ -181,3 +181,4 @@ everything a reader needs is in the article.
 | 185 | [Checking a Trader's Volatility Marks Before Trusting the P&L](https://thethirdmoment.medium.com/checking-a-traders-volatility-marks-before-trusting-the-p-l-aa52f4c1c4ed) |
 | 186 | [Who Gains From the Seconds After a Government Bond Trade](https://thethirdmoment.medium.com/who-gains-from-the-seconds-after-a-government-bond-trade-886fd47fbe1b) |
 | 187 | [What a Gas Storage Lease Is Worth Beyond the Summer-Winter Spread](https://thethirdmoment.medium.com/what-a-gas-storage-lease-is-worth-beyond-the-summer-winter-spread-be4cef41ee34) |
+| 188 | [How a Stable Value Fund Keeps a Bond Loss Off Retirement Statements](https://thethirdmoment.medium.com/how-a-stable-value-fund-keeps-a-bond-loss-off-retirement-statements-ca8fdb3221e5) |
