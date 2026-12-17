@@ -200,3 +200,4 @@ everything a reader needs is in the article.
 | 204 | [How Compliance Catches a Manager Who Hands Out the Best Fills](https://thethirdmoment.medium.com/how-compliance-catches-a-manager-who-hands-out-the-best-fills-2f9e2e422250) |
 | 206 | [What It Costs to Roll a Bond Future to the Next Contract](https://thethirdmoment.medium.com/what-it-costs-to-roll-a-bond-future-to-the-next-contract-e62f4979a014) |
 | 207 | [How Oil-Indexed LNG Contracts Drift From Spot, and Who Pays](https://thethirdmoment.medium.com/how-oil-indexed-lng-contracts-drift-from-spot-and-who-pays-ad84b55c09ff) |
+| 208 | [How Much of a Broker League Table Is Noise](https://thethirdmoment.medium.com/how-much-of-a-broker-league-table-is-noise-e3ff5b146b5d) |
