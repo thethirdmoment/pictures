@@ -196,3 +196,4 @@ everything a reader needs is in the article.
 | 200 | [How a Covered Call Fund Pays a High Yield and Shrinks Its Capital](https://thethirdmoment.medium.com/how-a-covered-call-fund-pays-a-high-yield-and-shrinks-its-capital-936eaf357fe7) |
 | 201 | [When an Options Exchange Pulls a Market Maker's Quotes](https://thethirdmoment.medium.com/when-an-options-exchange-pulls-a-market-makers-quotes-30307da092e0) |
 | 202 | [What the Seller of a Bond Future Gets to Choose](https://thethirdmoment.medium.com/what-the-seller-of-a-bond-future-gets-to-choose-5a8ba7978fe1) |
+| 203 | [How Fast to Sail a Cargo That Boils Away](https://thethirdmoment.medium.com/how-fast-to-sail-a-cargo-that-boils-away-dc2032f3cb55) |
