@@ -189,3 +189,4 @@ everything a reader needs is in the article.
 | 193 | [How a Risk Engine Computes Greeks for a Monte Carlo Price](https://thethirdmoment.medium.com/how-a-risk-engine-computes-greeks-for-a-monte-carlo-price-260cbc1db0d4) |
 | 194 | [What a Covered Bond's Double Claim Is Worth](https://thethirdmoment.medium.com/what-a-covered-bonds-double-claim-is-worth-ce38be0e97d0) |
 | 195 | [What a Year of Gas Pipeline Capacity Is Worth as a Daily Option](https://thethirdmoment.medium.com/what-a-year-of-gas-pipeline-capacity-is-worth-as-a-daily-option-620f6585e6af) |
+| 196 | [Forecasting Ten Years of Stock Returns From Yield, Growth and Price](https://thethirdmoment.medium.com/forecasting-ten-years-of-stock-returns-from-yield-growth-and-price-72040765e180) |
