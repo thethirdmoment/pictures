@@ -192,3 +192,4 @@ everything a reader needs is in the article.
 | 196 | [Forecasting Ten Years of Stock Returns From Yield, Growth and Price](https://thethirdmoment.medium.com/forecasting-ten-years-of-stock-returns-from-yield-growth-and-price-72040765e180) |
 | 197 | [Which Option Quotes to Update First Under a Message Cap](https://thethirdmoment.medium.com/which-option-quotes-to-update-first-under-a-message-cap-2e6044591a9d) |
 | 198 | [Why Two Euro Governments Pay Different Yields](https://thethirdmoment.medium.com/why-two-euro-governments-pay-different-yields-7f5935e9a1da) |
+| 199 | [What a Gas Swing Contract's Flexibility Is Worth to the Buyer](https://thethirdmoment.medium.com/what-a-gas-swing-contracts-flexibility-is-worth-to-the-buyer-6f5b638ca5c7) |
