@@ -193,3 +193,4 @@ everything a reader needs is in the article.
 | 197 | [Which Option Quotes to Update First Under a Message Cap](https://thethirdmoment.medium.com/which-option-quotes-to-update-first-under-a-message-cap-2e6044591a9d) |
 | 198 | [Why Two Euro Governments Pay Different Yields](https://thethirdmoment.medium.com/why-two-euro-governments-pay-different-yields-7f5935e9a1da) |
 | 199 | [What a Gas Swing Contract's Flexibility Is Worth to the Buyer](https://thethirdmoment.medium.com/what-a-gas-swing-contracts-flexibility-is-worth-to-the-buyer-6f5b638ca5c7) |
+| 200 | [How a Covered Call Fund Pays a High Yield and Shrinks Its Capital](https://thethirdmoment.medium.com/how-a-covered-call-fund-pays-a-high-yield-and-shrinks-its-capital-936eaf357fe7) |
