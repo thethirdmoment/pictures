@@ -190,3 +190,4 @@ everything a reader needs is in the article.
 | 194 | [What a Covered Bond's Double Claim Is Worth](https://thethirdmoment.medium.com/what-a-covered-bonds-double-claim-is-worth-ce38be0e97d0) |
 | 195 | [What a Year of Gas Pipeline Capacity Is Worth as a Daily Option](https://thethirdmoment.medium.com/what-a-year-of-gas-pipeline-capacity-is-worth-as-a-daily-option-620f6585e6af) |
 | 196 | [Forecasting Ten Years of Stock Returns From Yield, Growth and Price](https://thethirdmoment.medium.com/forecasting-ten-years-of-stock-returns-from-yield-growth-and-price-72040765e180) |
+| 197 | [Which Option Quotes to Update First Under a Message Cap](https://thethirdmoment.medium.com/which-option-quotes-to-update-first-under-a-message-cap-2e6044591a9d) |
