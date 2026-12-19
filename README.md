@@ -205,6 +205,7 @@ everything a reader needs is in the article.
 | 208 | [How Much of a Broker League Table Is Noise](https://thethirdmoment.medium.com/how-much-of-a-broker-league-table-is-noise-e3ff5b146b5d) |
 | 209 | [What a Bank Charges to Hold a Hedge Fund's Stocks for It](https://thethirdmoment.medium.com/what-a-bank-charges-to-hold-a-hedge-funds-stocks-for-it-77755e24b93c) |
 | 210 | [How a Midcurve Option Prices the Rate Path a Year Ahead](https://thethirdmoment.medium.com/how-a-midcurve-option-prices-the-rate-path-a-year-ahead-418939920351) |
+| 211 | [Why a Gas Plant Is Worth Less Than Its Spark Spread Options](https://thethirdmoment.medium.com/why-a-gas-plant-is-worth-less-than-its-spark-spread-options-44f3456a8aa3) |
 | 217 | [Trading the Gap Between Inflation Swaps and Linked Bonds](https://thethirdmoment.medium.com/trading-the-gap-between-inflation-swaps-and-linked-bonds-bfc501af4fb7) |
 | 218 | [What a Better Weather Forecast Is Worth to a Gas Trader](https://thethirdmoment.medium.com/what-a-better-weather-forecast-is-worth-to-a-gas-trader-0c208f7c6c79) |
 | 219 | [How a Hedge Fund Seeder Gets Paid](https://thethirdmoment.medium.com/how-a-hedge-fund-seeder-gets-paid-45cfc2576af1) |
