@@ -199,6 +199,7 @@ everything a reader needs is in the article.
 | 202 | [What the Seller of a Bond Future Gets to Choose](https://thethirdmoment.medium.com/what-the-seller-of-a-bond-future-gets-to-choose-5a8ba7978fe1) |
 | 203 | [How Fast to Sail a Cargo That Boils Away](https://thethirdmoment.medium.com/how-fast-to-sail-a-cargo-that-boils-away-dc2032f3cb55) |
 | 204 | [How Compliance Catches a Manager Who Hands Out the Best Fills](https://thethirdmoment.medium.com/how-compliance-catches-a-manager-who-hands-out-the-best-fills-2f9e2e422250) |
+| 205 | [What a Desk Selling an Autocallable Every Month Has to Hedge](https://thethirdmoment.medium.com/what-a-desk-selling-an-autocallable-every-month-has-to-hedge-d5aa34a4d464) |
 | 206 | [What It Costs to Roll a Bond Future to the Next Contract](https://thethirdmoment.medium.com/what-it-costs-to-roll-a-bond-future-to-the-next-contract-e62f4979a014) |
 | 207 | [How Oil-Indexed LNG Contracts Drift From Spot, and Who Pays](https://thethirdmoment.medium.com/how-oil-indexed-lng-contracts-drift-from-spot-and-who-pays-ad84b55c09ff) |
 | 208 | [How Much of a Broker League Table Is Noise](https://thethirdmoment.medium.com/how-much-of-a-broker-league-table-is-noise-e3ff5b146b5d) |
