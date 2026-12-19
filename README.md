@@ -207,3 +207,4 @@ everything a reader needs is in the article.
 | 219 | [How a Hedge Fund Seeder Gets Paid](https://thethirdmoment.medium.com/how-a-hedge-fund-seeder-gets-paid-45cfc2576af1) |
 | 220 | [Why Bond Index Funds Buy Longer Bonds at Every Month-End](https://thethirdmoment.medium.com/why-bond-index-funds-buy-longer-bonds-at-every-month-end-cd5fe3f9d9c3) |
 | 221 | [What a Hurricane Season Can Cost a Coastal Refinery](https://thethirdmoment.medium.com/what-a-hurricane-season-can-cost-a-coastal-refinery-d263d552971b) |
+| 222 | [What a Stake in a Private Equity Firm Is Worth](https://thethirdmoment.medium.com/what-a-stake-in-a-private-equity-firm-is-worth-4bfdb75b9ed4) |
