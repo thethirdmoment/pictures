@@ -208,6 +208,7 @@ everything a reader needs is in the article.
 | 211 | [Why a Gas Plant Is Worth Less Than Its Spark Spread Options](https://thethirdmoment.medium.com/why-a-gas-plant-is-worth-less-than-its-spark-spread-options-44f3456a8aa3) |
 | 212 | [The Incentive Fee Is a Call Option the Investor Writes](https://thethirdmoment.medium.com/the-incentive-fee-is-a-call-option-the-investor-writes-c1cd1a100abd) |
 | 213 | [What a Bank Takes On When a Founder Hedges One Stock](https://thethirdmoment.medium.com/what-a-bank-takes-on-when-a-founder-hedges-one-stock-f1f353affc80) |
+| 214 | [How an Inflation Options Desk Prices Both Tails](https://thethirdmoment.medium.com/how-an-inflation-options-desk-prices-both-tails-04e16cf61f21) |
 | 217 | [Trading the Gap Between Inflation Swaps and Linked Bonds](https://thethirdmoment.medium.com/trading-the-gap-between-inflation-swaps-and-linked-bonds-bfc501af4fb7) |
 | 218 | [What a Better Weather Forecast Is Worth to a Gas Trader](https://thethirdmoment.medium.com/what-a-better-weather-forecast-is-worth-to-a-gas-trader-0c208f7c6c79) |
 | 219 | [How a Hedge Fund Seeder Gets Paid](https://thethirdmoment.medium.com/how-a-hedge-fund-seeder-gets-paid-45cfc2576af1) |
