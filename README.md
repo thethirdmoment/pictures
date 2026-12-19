@@ -205,3 +205,4 @@ everything a reader needs is in the article.
 | 217 | [Trading the Gap Between Inflation Swaps and Linked Bonds](https://thethirdmoment.medium.com/trading-the-gap-between-inflation-swaps-and-linked-bonds-bfc501af4fb7) |
 | 218 | [What a Better Weather Forecast Is Worth to a Gas Trader](https://thethirdmoment.medium.com/what-a-better-weather-forecast-is-worth-to-a-gas-trader-0c208f7c6c79) |
 | 219 | [How a Hedge Fund Seeder Gets Paid](https://thethirdmoment.medium.com/how-a-hedge-fund-seeder-gets-paid-45cfc2576af1) |
+| 220 | [Why Bond Index Funds Buy Longer Bonds at Every Month-End](https://thethirdmoment.medium.com/why-bond-index-funds-buy-longer-bonds-at-every-month-end-cd5fe3f9d9c3) |
