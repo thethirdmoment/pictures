@@ -220,3 +220,4 @@ everything a reader needs is in the article.
 | 223 | [What a Mandatory Convertible Investor Gives Up for the Coupon](https://thethirdmoment.medium.com/what-a-mandatory-convertible-investor-gives-up-for-the-coupon-3bd890a2ad10) |
 | 225 | [When a Wind Farm Should Trade Its Forecast Error Before Delivery](https://thethirdmoment.medium.com/when-a-wind-farm-should-trade-its-forecast-error-before-delivery-22572bbeff7f) |
 | 226 | [What More Debt Does to a Buyout's Return and Its Risk](https://thethirdmoment.medium.com/what-more-debt-does-to-a-buyouts-return-and-its-risk-73bc4e5c9205) |
+| 227 | [Who Pays When an Index Future Rolls to the Next Contract](https://thethirdmoment.medium.com/who-pays-when-an-index-future-rolls-to-the-next-contract-0d277f293c31) |
