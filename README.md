@@ -218,3 +218,4 @@ everything a reader needs is in the article.
 | 221 | [What a Hurricane Season Can Cost a Coastal Refinery](https://thethirdmoment.medium.com/what-a-hurricane-season-can-cost-a-coastal-refinery-d263d552971b) |
 | 222 | [What a Stake in a Private Equity Firm Is Worth](https://thethirdmoment.medium.com/what-a-stake-in-a-private-equity-firm-is-worth-4bfdb75b9ed4) |
 | 223 | [What a Mandatory Convertible Investor Gives Up for the Coupon](https://thethirdmoment.medium.com/what-a-mandatory-convertible-investor-gives-up-for-the-coupon-3bd890a2ad10) |
+| 225 | [When a Wind Farm Should Trade Its Forecast Error Before Delivery](https://thethirdmoment.medium.com/when-a-wind-farm-should-trade-its-forecast-error-before-delivery-22572bbeff7f) |
