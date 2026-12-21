@@ -224,3 +224,4 @@ everything a reader needs is in the article.
 | 228 | [How Much of a Central Bank's Reserves Should Sit in Bills](https://thethirdmoment.medium.com/how-much-of-a-central-banks-reserves-should-sit-in-bills-613e1b4a6e00) |
 | 229 | [How to Offer a Power Plant That Costs Money to Start](https://thethirdmoment.medium.com/how-to-offer-a-power-plant-that-costs-money-to-start-e14ca19001aa) |
 | 230 | [Who Gets Paid When a Private Equity Fund Sells a Company](https://thethirdmoment.medium.com/who-gets-paid-when-a-private-equity-fund-sells-a-company-f0cfd53dfe6d) |
+| 231 | [What a Treasury Bill Trader Earns When Bill Supply Swings](https://thethirdmoment.medium.com/what-a-treasury-bill-trader-earns-when-bill-supply-swings-97ad5108fa5e) |
