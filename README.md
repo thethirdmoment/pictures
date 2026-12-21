@@ -223,3 +223,4 @@ everything a reader needs is in the article.
 | 227 | [Who Pays When an Index Future Rolls to the Next Contract](https://thethirdmoment.medium.com/who-pays-when-an-index-future-rolls-to-the-next-contract-0d277f293c31) |
 | 228 | [How Much of a Central Bank's Reserves Should Sit in Bills](https://thethirdmoment.medium.com/how-much-of-a-central-banks-reserves-should-sit-in-bills-613e1b4a6e00) |
 | 229 | [How to Offer a Power Plant That Costs Money to Start](https://thethirdmoment.medium.com/how-to-offer-a-power-plant-that-costs-money-to-start-e14ca19001aa) |
+| 230 | [Who Gets Paid When a Private Equity Fund Sells a Company](https://thethirdmoment.medium.com/who-gets-paid-when-a-private-equity-fund-sells-a-company-f0cfd53dfe6d) |
