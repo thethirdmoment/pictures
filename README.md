@@ -221,3 +221,4 @@ everything a reader needs is in the article.
 | 225 | [When a Wind Farm Should Trade Its Forecast Error Before Delivery](https://thethirdmoment.medium.com/when-a-wind-farm-should-trade-its-forecast-error-before-delivery-22572bbeff7f) |
 | 226 | [What More Debt Does to a Buyout's Return and Its Risk](https://thethirdmoment.medium.com/what-more-debt-does-to-a-buyouts-return-and-its-risk-73bc4e5c9205) |
 | 227 | [Who Pays When an Index Future Rolls to the Next Contract](https://thethirdmoment.medium.com/who-pays-when-an-index-future-rolls-to-the-next-contract-0d277f293c31) |
+| 229 | [How to Offer a Power Plant That Costs Money to Start](https://thethirdmoment.medium.com/how-to-offer-a-power-plant-that-costs-money-to-start-e14ca19001aa) |
