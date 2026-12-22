@@ -227,3 +227,4 @@ everything a reader needs is in the article.
 | 231 | [What a Treasury Bill Trader Earns When Bill Supply Swings](https://thethirdmoment.medium.com/what-a-treasury-bill-trader-earns-when-bill-supply-swings-97ad5108fa5e) |
 | 232 | [How a Line Outage Turns a Transmission Right Upside Down](https://thethirdmoment.medium.com/how-a-line-outage-turns-a-transmission-right-upside-down-ca794aae20f9) |
 | 233 | [Why a Private Equity Fund's IRR Flatters It](https://thethirdmoment.medium.com/why-a-private-equity-funds-irr-flatters-it-a73a7c2c6279) |
+| 234 | [Why the Overnight Repo Rate Spikes When Bank Reserves Run Short](https://thethirdmoment.medium.com/why-the-overnight-repo-rate-spikes-when-bank-reserves-run-short-d8d190acaed2) |
