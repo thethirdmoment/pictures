@@ -233,3 +233,4 @@ everything a reader needs is in the article.
 | 237 | [Two Attribution Reports on the Same Bond Portfolio](https://thethirdmoment.medium.com/two-attribution-reports-on-the-same-bond-portfolio-2e12dd02c016) |
 | 238 | [Why the Day-Ahead Power Premium Is Smaller Than It Looks](https://thethirdmoment.medium.com/why-the-day-ahead-power-premium-is-smaller-than-it-looks-e98a4ed3a70c) |
 | 239 | [What a NAV Lender Risks When a Fund's Marks Lag a Fall](https://thethirdmoment.medium.com/what-a-nav-lender-risks-when-a-funds-marks-lag-a-fall-8f238054c7fb) |
+| 240 | [Quoting an ETF While Its Home Market Is Closed](https://thethirdmoment.medium.com/quoting-an-etf-while-its-home-market-is-closed-eaddce296d42) |
