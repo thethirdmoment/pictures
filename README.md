@@ -230,3 +230,4 @@ everything a reader needs is in the article.
 | 234 | [Why the Overnight Repo Rate Spikes When Bank Reserves Run Short](https://thethirdmoment.medium.com/why-the-overnight-repo-rate-spikes-when-bank-reserves-run-short-d8d190acaed2) |
 | 235 | [What a Capacity Auction Pays a Peaking Power Plant](https://thethirdmoment.medium.com/what-a-capacity-auction-pays-a-peaking-power-plant-c85fdb489f62) |
 | 236 | [What a Subscription Line Does to a Private Equity Fund's Returns](https://thethirdmoment.medium.com/what-a-subscription-line-does-to-a-private-equity-funds-returns-5882cc1264b8) |
+| 237 | [Two Attribution Reports on the Same Bond Portfolio](https://thethirdmoment.medium.com/two-attribution-reports-on-the-same-bond-portfolio-2e12dd02c016) |
