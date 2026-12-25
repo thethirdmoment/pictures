@@ -241,6 +241,7 @@ everything a reader needs is in the article.
 | 245 | [What a 9% Reverse Convertible Is Worth on the Day It Is Sold](https://thethirdmoment.medium.com/what-a-9-reverse-convertible-is-worth-on-the-day-it-is-sold-4d950e6f2932) |
 | 246 | [Pricing an FX Forward the Bank May Never Have to Deliver](https://thethirdmoment.medium.com/pricing-an-fx-forward-the-bank-may-never-have-to-deliver-d65f41263aac) |
 | 247 | [Why a Fully Hedged Power Supplier Still Loses Money in a Heat Wave](https://thethirdmoment.medium.com/why-a-fully-hedged-power-supplier-still-loses-money-in-a-heat-wave-b6ed0938fc76) |
+| 249 | [Why the Same Coverage Ratio Can Hide Very Different Loan Risk](https://thethirdmoment.medium.com/why-the-same-coverage-ratio-can-hide-very-different-loan-risk-b8abd08b94ab) |
 | 294 | [Why a Stop Order Can Sell Far Below Its Stop Price](https://thethirdmoment.medium.com/why-a-stop-order-can-sell-far-below-its-stop-price-691d57fc11a8) |
 | 295 | [Why Yields Fall Before Index Funds Buy a Single Bond](https://thethirdmoment.medium.com/why-yields-fall-before-index-funds-buy-a-single-bond-02a7f211a43e) |
 | 298 | [When a Fast Guess Beats a Careful Read of the News](https://thethirdmoment.medium.com/when-a-fast-guess-beats-a-careful-read-of-the-news-f586cc89f51f) |
