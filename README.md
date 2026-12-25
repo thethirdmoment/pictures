@@ -238,3 +238,4 @@ everything a reader needs is in the article.
 | 242 | [Why an Optimizer Loves Private Assets](https://thethirdmoment.medium.com/why-an-optimizer-loves-private-assets-3dd79950ee58) |
 | 243 | [Why a Thinly Traded ETF Can Be Cheap to Buy in Size](https://thethirdmoment.medium.com/why-a-thinly-traded-etf-can-be-cheap-to-buy-in-size-3f0dd919c3ba) |
 | 244 | [How Much of a Power Plant's Output to Sell in Advance](https://thethirdmoment.medium.com/how-much-of-a-power-plants-output-to-sell-in-advance-2d09f47c171f) |
+| 245 | [What a 9% Reverse Convertible Is Worth on the Day It Is Sold](https://thethirdmoment.medium.com/what-a-9-reverse-convertible-is-worth-on-the-day-it-is-sold-4d950e6f2932) |
