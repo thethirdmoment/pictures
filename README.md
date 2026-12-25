@@ -242,6 +242,7 @@ everything a reader needs is in the article.
 | 246 | [Pricing an FX Forward the Bank May Never Have to Deliver](https://thethirdmoment.medium.com/pricing-an-fx-forward-the-bank-may-never-have-to-deliver-d65f41263aac) |
 | 294 | [Why a Stop Order Can Sell Far Below Its Stop Price](https://thethirdmoment.medium.com/why-a-stop-order-can-sell-far-below-its-stop-price-691d57fc11a8) |
 | 295 | [Why Yields Fall Before Index Funds Buy a Single Bond](https://thethirdmoment.medium.com/why-yields-fall-before-index-funds-buy-a-single-bond-02a7f211a43e) |
+| 298 | [When a Fast Guess Beats a Careful Read of the News](https://thethirdmoment.medium.com/when-a-fast-guess-beats-a-careful-read-of-the-news-f586cc89f51f) |
 | 300 | [Why Hedging the Fuel Can Make a Renewable Diesel Plant Riskier](https://thethirdmoment.medium.com/why-hedging-the-fuel-can-make-a-renewable-diesel-plant-riskier-454773f1ce22) |
 | 307 | [Cash or Government Bonds in a Bank's Liquidity Buffer](https://thethirdmoment.medium.com/cash-or-government-bonds-in-a-banks-liquidity-buffer-90335841d1c4) |
 | 309 | [Why an Insurer Might Prefer a 6% Bond to an 8.4% Bond](https://thethirdmoment.medium.com/why-an-insurer-might-prefer-a-6-bond-to-an-8-4-bond-c93eb9a113a8) |
