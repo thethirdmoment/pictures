@@ -240,6 +240,7 @@ everything a reader needs is in the article.
 | 244 | [How Much of a Power Plant's Output to Sell in Advance](https://thethirdmoment.medium.com/how-much-of-a-power-plants-output-to-sell-in-advance-2d09f47c171f) |
 | 245 | [What a 9% Reverse Convertible Is Worth on the Day It Is Sold](https://thethirdmoment.medium.com/what-a-9-reverse-convertible-is-worth-on-the-day-it-is-sold-4d950e6f2932) |
 | 246 | [Pricing an FX Forward the Bank May Never Have to Deliver](https://thethirdmoment.medium.com/pricing-an-fx-forward-the-bank-may-never-have-to-deliver-d65f41263aac) |
+| 294 | [Why a Stop Order Can Sell Far Below Its Stop Price](https://thethirdmoment.medium.com/why-a-stop-order-can-sell-far-below-its-stop-price-691d57fc11a8) |
 | 295 | [Why Yields Fall Before Index Funds Buy a Single Bond](https://thethirdmoment.medium.com/why-yields-fall-before-index-funds-buy-a-single-bond-02a7f211a43e) |
 | 300 | [Why Hedging the Fuel Can Make a Renewable Diesel Plant Riskier](https://thethirdmoment.medium.com/why-hedging-the-fuel-can-make-a-renewable-diesel-plant-riskier-454773f1ce22) |
 | 307 | [Cash or Government Bonds in a Bank's Liquidity Buffer](https://thethirdmoment.medium.com/cash-or-government-bonds-in-a-banks-liquidity-buffer-90335841d1c4) |
