@@ -241,3 +241,4 @@ everything a reader needs is in the article.
 | 245 | [What a 9% Reverse Convertible Is Worth on the Day It Is Sold](https://thethirdmoment.medium.com/what-a-9-reverse-convertible-is-worth-on-the-day-it-is-sold-4d950e6f2932) |
 | 246 | [Pricing an FX Forward the Bank May Never Have to Deliver](https://thethirdmoment.medium.com/pricing-an-fx-forward-the-bank-may-never-have-to-deliver-d65f41263aac) |
 | 295 | [Why Yields Fall Before Index Funds Buy a Single Bond](https://thethirdmoment.medium.com/why-yields-fall-before-index-funds-buy-a-single-bond-02a7f211a43e) |
+| 300 | [Why Hedging the Fuel Can Make a Renewable Diesel Plant Riskier](https://thethirdmoment.medium.com/why-hedging-the-fuel-can-make-a-renewable-diesel-plant-riskier-454773f1ce22) |
