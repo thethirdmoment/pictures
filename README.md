@@ -237,3 +237,4 @@ everything a reader needs is in the article.
 | 241 | [How a Hydro Scheduler Decides When the Dam Should Run](https://thethirdmoment.medium.com/how-a-hydro-scheduler-decides-when-the-dam-should-run-a83675ba29e5) |
 | 242 | [Why an Optimizer Loves Private Assets](https://thethirdmoment.medium.com/why-an-optimizer-loves-private-assets-3dd79950ee58) |
 | 243 | [Why a Thinly Traded ETF Can Be Cheap to Buy in Size](https://thethirdmoment.medium.com/why-a-thinly-traded-etf-can-be-cheap-to-buy-in-size-3f0dd919c3ba) |
+| 244 | [How Much of a Power Plant's Output to Sell in Advance](https://thethirdmoment.medium.com/how-much-of-a-power-plants-output-to-sell-in-advance-2d09f47c171f) |
