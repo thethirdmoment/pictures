@@ -236,3 +236,4 @@ everything a reader needs is in the article.
 | 240 | [Quoting an ETF While Its Home Market Is Closed](https://thethirdmoment.medium.com/quoting-an-etf-while-its-home-market-is-closed-eaddce296d42) |
 | 241 | [How a Hydro Scheduler Decides When the Dam Should Run](https://thethirdmoment.medium.com/how-a-hydro-scheduler-decides-when-the-dam-should-run-a83675ba29e5) |
 | 242 | [Why an Optimizer Loves Private Assets](https://thethirdmoment.medium.com/why-an-optimizer-loves-private-assets-3dd79950ee58) |
+| 243 | [Why a Thinly Traded ETF Can Be Cheap to Buy in Size](https://thethirdmoment.medium.com/why-a-thinly-traded-etf-can-be-cheap-to-buy-in-size-3f0dd919c3ba) |
