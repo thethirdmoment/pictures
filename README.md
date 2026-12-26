@@ -241,6 +241,7 @@ everything a reader needs is in the article.
 | 245 | [What a 9% Reverse Convertible Is Worth on the Day It Is Sold](https://thethirdmoment.medium.com/what-a-9-reverse-convertible-is-worth-on-the-day-it-is-sold-4d950e6f2932) |
 | 246 | [Pricing an FX Forward the Bank May Never Have to Deliver](https://thethirdmoment.medium.com/pricing-an-fx-forward-the-bank-may-never-have-to-deliver-d65f41263aac) |
 | 247 | [Why a Fully Hedged Power Supplier Still Loses Money in a Heat Wave](https://thethirdmoment.medium.com/why-a-fully-hedged-power-supplier-still-loses-money-in-a-heat-wave-b6ed0938fc76) |
+| 248 | [Why Capital Protection Works Until the Market Gaps](https://thethirdmoment.medium.com/why-capital-protection-works-until-the-market-gaps-18a8edb69f29) |
 | 249 | [Why the Same Coverage Ratio Can Hide Very Different Loan Risk](https://thethirdmoment.medium.com/why-the-same-coverage-ratio-can-hide-very-different-loan-risk-b8abd08b94ab) |
 | 250 | [How Accurate an Electricity Demand Forecast Needs to Be](https://thethirdmoment.medium.com/how-accurate-an-electricity-demand-forecast-needs-to-be-7754b997f7d6) |
 | 253 | [Why Solar Farms Earn Less as More Solar Gets Built](https://thethirdmoment.medium.com/why-solar-farms-earn-less-as-more-solar-gets-built-dc827ef16bc0) |
