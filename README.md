@@ -257,6 +257,7 @@ everything a reader needs is in the article.
 | 261 | [Why One Trade Cannot Lock In a Merger With a Collar](https://thethirdmoment.medium.com/why-one-trade-cannot-lock-in-a-merger-with-a-collar-e43f3e6ba0cd) |
 | 262 | [What a Borrowing Base Protects When the Borrower Weakens](https://thethirdmoment.medium.com/what-a-borrowing-base-protects-when-the-borrower-weakens-a5515c4e6b02) |
 | 263 | [How a Merger Arbitrage Manager Sizes Deals That Break Together](https://thethirdmoment.medium.com/how-a-merger-arbitrage-manager-sizes-deals-that-break-together-e8bab92f6249) |
+| 264 | [How a Price Is Set When a Fund Manager Sells a Company to Itself](https://thethirdmoment.medium.com/how-a-price-is-set-when-a-fund-manager-sells-a-company-to-itself-9de8800d268b) |
 | 294 | [Why a Stop Order Can Sell Far Below Its Stop Price](https://thethirdmoment.medium.com/why-a-stop-order-can-sell-far-below-its-stop-price-691d57fc11a8) |
 | 295 | [Why Yields Fall Before Index Funds Buy a Single Bond](https://thethirdmoment.medium.com/why-yields-fall-before-index-funds-buy-a-single-bond-02a7f211a43e) |
 | 298 | [When a Fast Guess Beats a Careful Read of the News](https://thethirdmoment.medium.com/when-a-fast-guess-beats-a-careful-read-of-the-news-f586cc89f51f) |
