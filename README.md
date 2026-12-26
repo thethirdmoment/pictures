@@ -244,6 +244,7 @@ everything a reader needs is in the article.
 | 248 | [Why Capital Protection Works Until the Market Gaps](https://thethirdmoment.medium.com/why-capital-protection-works-until-the-market-gaps-18a8edb69f29) |
 | 249 | [Why the Same Coverage Ratio Can Hide Very Different Loan Risk](https://thethirdmoment.medium.com/why-the-same-coverage-ratio-can-hide-very-different-loan-risk-b8abd08b94ab) |
 | 250 | [How Accurate an Electricity Demand Forecast Needs to Be](https://thethirdmoment.medium.com/how-accurate-an-electricity-demand-forecast-needs-to-be-7754b997f7d6) |
+| 251 | [How Much Debt a Building Can Carry Past Its Refinancing Date](https://thethirdmoment.medium.com/how-much-debt-a-building-can-carry-past-its-refinancing-date-918d9f1fd97b) |
 | 253 | [Why Solar Farms Earn Less as More Solar Gets Built](https://thethirdmoment.medium.com/why-solar-farms-earn-less-as-more-solar-gets-built-dc827ef16bc0) |
 | 294 | [Why a Stop Order Can Sell Far Below Its Stop Price](https://thethirdmoment.medium.com/why-a-stop-order-can-sell-far-below-its-stop-price-691d57fc11a8) |
 | 295 | [Why Yields Fall Before Index Funds Buy a Single Bond](https://thethirdmoment.medium.com/why-yields-fall-before-index-funds-buy-a-single-bond-02a7f211a43e) |
