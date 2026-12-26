@@ -253,6 +253,7 @@ everything a reader needs is in the article.
 | 257 | [How a Demand Response Aggregator Pays for Power Not Used](https://thethirdmoment.medium.com/how-a-demand-response-aggregator-pays-for-power-not-used-cd1a7b33824b) |
 | 258 | [Does a Toll Road Protect Its Owner From Inflation?](https://thethirdmoment.medium.com/does-a-toll-road-protect-its-owner-from-inflation-82b75808594b) |
 | 259 | [What a Battery Gives Up for Every Hour It Is Held in Reserve](https://thethirdmoment.medium.com/what-a-battery-gives-up-for-every-hour-it-is-held-in-reserve-1674909d284d) |
+| 260 | [How a Bank Decides What a Solar Farm Can Borrow](https://thethirdmoment.medium.com/how-a-bank-decides-what-a-solar-farm-can-borrow-d43063ec6f60) |
 | 294 | [Why a Stop Order Can Sell Far Below Its Stop Price](https://thethirdmoment.medium.com/why-a-stop-order-can-sell-far-below-its-stop-price-691d57fc11a8) |
 | 295 | [Why Yields Fall Before Index Funds Buy a Single Bond](https://thethirdmoment.medium.com/why-yields-fall-before-index-funds-buy-a-single-bond-02a7f211a43e) |
 | 298 | [When a Fast Guess Beats a Careful Read of the News](https://thethirdmoment.medium.com/when-a-fast-guess-beats-a-careful-read-of-the-news-f586cc89f51f) |
