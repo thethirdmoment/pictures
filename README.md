@@ -250,6 +250,7 @@ everything a reader needs is in the article.
 | 254 | [Why Extending Property Loans Can Make a Lender's Losses Bigger](https://thethirdmoment.medium.com/why-extending-property-loans-can-make-a-lenders-losses-bigger-d61a68e1362e) |
 | 255 | [Who Pays When a Stock Jumps Through the Stop](https://thethirdmoment.medium.com/who-pays-when-a-stock-jumps-through-the-stop-362742604b45) |
 | 256 | [What an FX Algorithm Saves on a Large Order and What It Risks](https://thethirdmoment.medium.com/what-an-fx-algorithm-saves-on-a-large-order-and-what-it-risks-d6c7b177fe72) |
+| 257 | [How a Demand Response Aggregator Pays for Power Not Used](https://thethirdmoment.medium.com/how-a-demand-response-aggregator-pays-for-power-not-used-cd1a7b33824b) |
 | 294 | [Why a Stop Order Can Sell Far Below Its Stop Price](https://thethirdmoment.medium.com/why-a-stop-order-can-sell-far-below-its-stop-price-691d57fc11a8) |
 | 295 | [Why Yields Fall Before Index Funds Buy a Single Bond](https://thethirdmoment.medium.com/why-yields-fall-before-index-funds-buy-a-single-bond-02a7f211a43e) |
 | 298 | [When a Fast Guess Beats a Careful Read of the News](https://thethirdmoment.medium.com/when-a-fast-guess-beats-a-careful-read-of-the-news-f586cc89f51f) |
