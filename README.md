@@ -269,6 +269,7 @@ everything a reader needs is in the article.
 | 272 | [When to Mothball a Power Plant Instead of Closing It](https://thethirdmoment.medium.com/when-to-mothball-a-power-plant-instead-of-closing-it-91c799e34622) |
 | 273 | [How Much of a Buyout's Gain Was the Market](https://thethirdmoment.medium.com/how-much-of-a-buyouts-gain-was-the-market-c7d52702b58b) |
 | 274 | [What a Share's Vote Is Worth and How a Trader Can Lose It](https://thethirdmoment.medium.com/what-a-shares-vote-is-worth-and-how-a-trader-can-lose-it-aaa78d9ed7f0) |
+| 275 | [What It Costs to Bet Against a Currency Peg](https://thethirdmoment.medium.com/what-it-costs-to-bet-against-a-currency-peg-b9602ec49f27) |
 | 294 | [Why a Stop Order Can Sell Far Below Its Stop Price](https://thethirdmoment.medium.com/why-a-stop-order-can-sell-far-below-its-stop-price-691d57fc11a8) |
 | 295 | [Why Yields Fall Before Index Funds Buy a Single Bond](https://thethirdmoment.medium.com/why-yields-fall-before-index-funds-buy-a-single-bond-02a7f211a43e) |
 | 298 | [When a Fast Guess Beats a Careful Read of the News](https://thethirdmoment.medium.com/when-a-fast-guess-beats-a-careful-read-of-the-news-f586cc89f51f) |
