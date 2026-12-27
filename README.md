@@ -264,6 +264,7 @@ everything a reader needs is in the article.
 | 267 | [When Co-Investing Beats the Private Equity Fund](https://thethirdmoment.medium.com/when-co-investing-beats-the-private-equity-fund-ee93c3f171b0) |
 | 268 | [What a Rights Issue Trader Keeps After Paying to Borrow the Shares](https://thethirdmoment.medium.com/what-a-rights-issue-trader-keeps-after-paying-to-borrow-the-shares-6386456d68d2) |
 | 269 | [How Long a Currency Value Signal Takes to Be Right](https://thethirdmoment.medium.com/how-long-a-currency-value-signal-takes-to-be-right-afe75f0ab591) |
+| 270 | [What Decides the Price of a Renewable Energy Certificate](https://thethirdmoment.medium.com/what-decides-the-price-of-a-renewable-energy-certificate-c48c4aa5da1d) |
 | 294 | [Why a Stop Order Can Sell Far Below Its Stop Price](https://thethirdmoment.medium.com/why-a-stop-order-can-sell-far-below-its-stop-price-691d57fc11a8) |
 | 295 | [Why Yields Fall Before Index Funds Buy a Single Bond](https://thethirdmoment.medium.com/why-yields-fall-before-index-funds-buy-a-single-bond-02a7f211a43e) |
 | 298 | [When a Fast Guess Beats a Careful Read of the News](https://thethirdmoment.medium.com/when-a-fast-guess-beats-a-careful-read-of-the-news-f586cc89f51f) |
