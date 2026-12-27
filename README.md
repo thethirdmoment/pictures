@@ -272,6 +272,7 @@ everything a reader needs is in the article.
 | 275 | [What It Costs to Bet Against a Currency Peg](https://thethirdmoment.medium.com/what-it-costs-to-bet-against-a-currency-peg-b9602ec49f27) |
 | 276 | [How Many Hours a Green Hydrogen Plant Should Run](https://thethirdmoment.medium.com/how-many-hours-a-green-hydrogen-plant-should-run-1548ece0edc1) |
 | 277 | [How Much a Seed Fund Should Keep for Follow-On Rounds](https://thethirdmoment.medium.com/how-much-a-seed-fund-should-keep-for-follow-on-rounds-1323af6c9bd7) |
+| 278 | [When Does Shorting an IPO Lock-Up Expiry Pay?](https://thethirdmoment.medium.com/when-does-shorting-an-ipo-lock-up-expiry-pay-cc1607873ce2) |
 | 294 | [Why a Stop Order Can Sell Far Below Its Stop Price](https://thethirdmoment.medium.com/why-a-stop-order-can-sell-far-below-its-stop-price-691d57fc11a8) |
 | 295 | [Why Yields Fall Before Index Funds Buy a Single Bond](https://thethirdmoment.medium.com/why-yields-fall-before-index-funds-buy-a-single-bond-02a7f211a43e) |
 | 298 | [When a Fast Guess Beats a Careful Read of the News](https://thethirdmoment.medium.com/when-a-fast-guess-beats-a-careful-read-of-the-news-f586cc89f51f) |
