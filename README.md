@@ -218,6 +218,7 @@ everything a reader needs is in the article.
 | 221 | [What a Hurricane Season Can Cost a Coastal Refinery](https://thethirdmoment.medium.com/what-a-hurricane-season-can-cost-a-coastal-refinery-d263d552971b) |
 | 222 | [What a Stake in a Private Equity Firm Is Worth](https://thethirdmoment.medium.com/what-a-stake-in-a-private-equity-firm-is-worth-4bfdb75b9ed4) |
 | 223 | [What a Mandatory Convertible Investor Gives Up for the Coupon](https://thethirdmoment.medium.com/what-a-mandatory-convertible-investor-gives-up-for-the-coupon-3bd890a2ad10) |
+| 224 | [Why a Debt Office Pays More to Borrow Long](https://thethirdmoment.medium.com/why-a-debt-office-pays-more-to-borrow-long-a9fd8c9f3cfc) |
 | 225 | [When a Wind Farm Should Trade Its Forecast Error Before Delivery](https://thethirdmoment.medium.com/when-a-wind-farm-should-trade-its-forecast-error-before-delivery-22572bbeff7f) |
 | 226 | [What More Debt Does to a Buyout's Return and Its Risk](https://thethirdmoment.medium.com/what-more-debt-does-to-a-buyouts-return-and-its-risk-73bc4e5c9205) |
 | 227 | [Who Pays When an Index Future Rolls to the Next Contract](https://thethirdmoment.medium.com/who-pays-when-an-index-future-rolls-to-the-next-contract-0d277f293c31) |
