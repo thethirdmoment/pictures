@@ -279,6 +279,7 @@ everything a reader needs is in the article.
 | 282 | [What Is Left of the Post-Earnings Drift After Trading Costs?](https://thethirdmoment.medium.com/what-is-left-of-the-post-earnings-drift-after-trading-costs-ba7f16921a99) |
 | 283 | [What a Bank Loses When a Currency Trade Settles Halfway](https://thethirdmoment.medium.com/what-a-bank-loses-when-a-currency-trade-settles-halfway-139a0412f2ee) |
 | 284 | [Finding the Power Trades That Lose Money on Purpose](https://thethirdmoment.medium.com/finding-the-power-trades-that-lose-money-on-purpose-a05517daf1f7) |
+| 285 | [Why a Fairly Priced Drug Royalty Usually Falls Short](https://thethirdmoment.medium.com/why-a-fairly-priced-drug-royalty-usually-falls-short-977a433261ee) |
 | 294 | [Why a Stop Order Can Sell Far Below Its Stop Price](https://thethirdmoment.medium.com/why-a-stop-order-can-sell-far-below-its-stop-price-691d57fc11a8) |
 | 295 | [Why Yields Fall Before Index Funds Buy a Single Bond](https://thethirdmoment.medium.com/why-yields-fall-before-index-funds-buy-a-single-bond-02a7f211a43e) |
 | 298 | [When a Fast Guess Beats a Careful Read of the News](https://thethirdmoment.medium.com/when-a-fast-guess-beats-a-careful-read-of-the-news-f586cc89f51f) |
