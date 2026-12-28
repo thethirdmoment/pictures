@@ -282,6 +282,7 @@ everything a reader needs is in the article.
 | 285 | [Why a Fairly Priced Drug Royalty Usually Falls Short](https://thethirdmoment.medium.com/why-a-fairly-priced-drug-royalty-usually-falls-short-977a433261ee) |
 | 286 | [When a Cheap Contingent Value Right Is Not a Bargain](https://thethirdmoment.medium.com/when-a-cheap-contingent-value-right-is-not-a-bargain-8230c6e0e4f8) |
 | 287 | [Why One Currency Can Have Two Swap Curves](https://thethirdmoment.medium.com/why-one-currency-can-have-two-swap-curves-12deb34bc091) |
+| 288 | [How Many Carbon Credits Does One Tonne Take?](https://thethirdmoment.medium.com/how-many-carbon-credits-does-one-tonne-take-e6df35e39411) |
 | 294 | [Why a Stop Order Can Sell Far Below Its Stop Price](https://thethirdmoment.medium.com/why-a-stop-order-can-sell-far-below-its-stop-price-691d57fc11a8) |
 | 295 | [Why Yields Fall Before Index Funds Buy a Single Bond](https://thethirdmoment.medium.com/why-yields-fall-before-index-funds-buy-a-single-bond-02a7f211a43e) |
 | 298 | [When a Fast Guess Beats a Careful Read of the News](https://thethirdmoment.medium.com/when-a-fast-guess-beats-a-careful-read-of-the-news-f586cc89f51f) |
