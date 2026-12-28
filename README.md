@@ -274,6 +274,7 @@ everything a reader needs is in the article.
 | 277 | [How Much a Seed Fund Should Keep for Follow-On Rounds](https://thethirdmoment.medium.com/how-much-a-seed-fund-should-keep-for-follow-on-rounds-1323af6c9bd7) |
 | 278 | [When Does Shorting an IPO Lock-Up Expiry Pay?](https://thethirdmoment.medium.com/when-does-shorting-an-ipo-lock-up-expiry-pay-cc1607873ce2) |
 | 279 | [How Traders Profit When One Currency Has Two Prices](https://thethirdmoment.medium.com/how-traders-profit-when-one-currency-has-two-prices-e5dc30c47d63) |
+| 280 | [How to Price Every Hour of Power for the Next Three Years](https://thethirdmoment.medium.com/how-to-price-every-hour-of-power-for-the-next-three-years-b31bf973c68f) |
 | 294 | [Why a Stop Order Can Sell Far Below Its Stop Price](https://thethirdmoment.medium.com/why-a-stop-order-can-sell-far-below-its-stop-price-691d57fc11a8) |
 | 295 | [Why Yields Fall Before Index Funds Buy a Single Bond](https://thethirdmoment.medium.com/why-yields-fall-before-index-funds-buy-a-single-bond-02a7f211a43e) |
 | 298 | [When a Fast Guess Beats a Careful Read of the News](https://thethirdmoment.medium.com/when-a-fast-guess-beats-a-careful-read-of-the-news-f586cc89f51f) |
