@@ -286,6 +286,7 @@ everything a reader needs is in the article.
 | 289 | [Why Old Aircraft Rent for More of Their Price Than New Ones](https://thethirdmoment.medium.com/why-old-aircraft-rent-for-more-of-their-price-than-new-ones-20d08d43a193) |
 | 290 | [How a Court Loss Can Still Beat the Takeover Price](https://thethirdmoment.medium.com/how-a-court-loss-can-still-beat-the-takeover-price-6ac5689ebd0f) |
 | 291 | [How a Falling Currency Turns a Sound Company Into a Default Risk](https://thethirdmoment.medium.com/how-a-falling-currency-turns-a-sound-company-into-a-default-risk-87eac4d09a8d) |
+| 292 | [Who Pays When Carbon Credits Arrive Two Years Late](https://thethirdmoment.medium.com/who-pays-when-carbon-credits-arrive-two-years-late-6b1c03d1e8fe) |
 | 294 | [Why a Stop Order Can Sell Far Below Its Stop Price](https://thethirdmoment.medium.com/why-a-stop-order-can-sell-far-below-its-stop-price-691d57fc11a8) |
 | 295 | [Why Yields Fall Before Index Funds Buy a Single Bond](https://thethirdmoment.medium.com/why-yields-fall-before-index-funds-buy-a-single-bond-02a7f211a43e) |
 | 298 | [When a Fast Guess Beats a Careful Read of the News](https://thethirdmoment.medium.com/when-a-fast-guess-beats-a-careful-read-of-the-news-f586cc89f51f) |
