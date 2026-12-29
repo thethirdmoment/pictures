@@ -306,3 +306,4 @@ everything a reader needs is in the article.
 | 309 | [Why an Insurer Might Prefer a 6% Bond to an 8.4% Bond](https://thethirdmoment.medium.com/why-an-insurer-might-prefer-a-6-bond-to-an-8-4-bond-c93eb9a113a8) |
 | 339 | [Why a Bank Books a Gain When Its Own Credit Gets Worse](https://thethirdmoment.medium.com/why-a-bank-books-a-gain-when-its-own-credit-gets-worse-4c601c7eba42) |
 | 340 | [Why a Bookrunner Leaves Money on the Table in an IPO](https://thethirdmoment.medium.com/why-a-bookrunner-leaves-money-on-the-table-in-an-ipo-3faed4c523c0) |
+| 341 | [The Internal Price That Makes a Losing Loan Look Profitable](https://thethirdmoment.medium.com/the-internal-price-that-makes-a-losing-loan-look-profitable-1d58a1e4d970) |
