@@ -297,6 +297,7 @@ everything a reader needs is in the article.
 | 300 | [Why Hedging the Fuel Can Make a Renewable Diesel Plant Riskier](https://thethirdmoment.medium.com/why-hedging-the-fuel-can-make-a-renewable-diesel-plant-riskier-454773f1ce22) |
 | 301 | [When a Real Estate Developer Should Wait Before Building](https://thethirdmoment.medium.com/when-a-real-estate-developer-should-wait-before-building-c154a2b8a103) |
 | 302 | [Why Beating VWAP on a Share Buyback Can Mislead](https://thethirdmoment.medium.com/why-beating-vwap-on-a-share-buyback-can-mislead-07f60da5bdaf) |
+| 303 | [How a Bank Pays Out Billions Before the Money Comes In](https://thethirdmoment.medium.com/how-a-bank-pays-out-billions-before-the-money-comes-in-f76cb485fcb0) |
 | 307 | [Cash or Government Bonds in a Bank's Liquidity Buffer](https://thethirdmoment.medium.com/cash-or-government-bonds-in-a-banks-liquidity-buffer-90335841d1c4) |
 | 309 | [Why an Insurer Might Prefer a 6% Bond to an 8.4% Bond](https://thethirdmoment.medium.com/why-an-insurer-might-prefer-a-6-bond-to-an-8-4-bond-c93eb9a113a8) |
 | 339 | [Why a Bank Books a Gain When Its Own Credit Gets Worse](https://thethirdmoment.medium.com/why-a-bank-books-a-gain-when-its-own-credit-gets-worse-4c601c7eba42) |
