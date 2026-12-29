@@ -302,5 +302,6 @@ everything a reader needs is in the article.
 | 305 | [How an Insurer Matches Its Bonds to the Claims It Must Pay](https://thethirdmoment.medium.com/how-an-insurer-matches-its-bonds-to-the-claims-it-must-pay-f2fb0cdefd2c) |
 | 306 | [What an Index Rule Costs the Funds That Follow It](https://thethirdmoment.medium.com/what-an-index-rule-costs-the-funds-that-follow-it-0fe08a14c48c) |
 | 307 | [Cash or Government Bonds in a Bank's Liquidity Buffer](https://thethirdmoment.medium.com/cash-or-government-bonds-in-a-banks-liquidity-buffer-90335841d1c4) |
+| 308 | [Why No Single Carbon Price Switches Power From Coal to Gas](https://thethirdmoment.medium.com/why-no-single-carbon-price-switches-power-from-coal-to-gas-6f3727207626) |
 | 309 | [Why an Insurer Might Prefer a 6% Bond to an 8.4% Bond](https://thethirdmoment.medium.com/why-an-insurer-might-prefer-a-6-bond-to-an-8-4-bond-c93eb9a113a8) |
 | 339 | [Why a Bank Books a Gain When Its Own Credit Gets Worse](https://thethirdmoment.medium.com/why-a-bank-books-a-gain-when-its-own-credit-gets-worse-4c601c7eba42) |
