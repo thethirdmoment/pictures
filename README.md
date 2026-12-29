@@ -299,6 +299,7 @@ everything a reader needs is in the article.
 | 302 | [Why Beating VWAP on a Share Buyback Can Mislead](https://thethirdmoment.medium.com/why-beating-vwap-on-a-share-buyback-can-mislead-07f60da5bdaf) |
 | 303 | [How a Bank Pays Out Billions Before the Money Comes In](https://thethirdmoment.medium.com/how-a-bank-pays-out-billions-before-the-money-comes-in-f76cb485fcb0) |
 | 304 | [How a Carbon Compliance Manager Buys Allowances for Uncertain Output](https://thethirdmoment.medium.com/how-a-carbon-compliance-manager-buys-allowances-for-uncertain-output-46ad5da8c222) |
+| 305 | [How an Insurer Matches Its Bonds to the Claims It Must Pay](https://thethirdmoment.medium.com/how-an-insurer-matches-its-bonds-to-the-claims-it-must-pay-f2fb0cdefd2c) |
 | 307 | [Cash or Government Bonds in a Bank's Liquidity Buffer](https://thethirdmoment.medium.com/cash-or-government-bonds-in-a-banks-liquidity-buffer-90335841d1c4) |
 | 309 | [Why an Insurer Might Prefer a 6% Bond to an 8.4% Bond](https://thethirdmoment.medium.com/why-an-insurer-might-prefer-a-6-bond-to-an-8-4-bond-c93eb9a113a8) |
 | 339 | [Why a Bank Books a Gain When Its Own Credit Gets Worse](https://thethirdmoment.medium.com/why-a-bank-books-a-gain-when-its-own-credit-gets-worse-4c601c7eba42) |
