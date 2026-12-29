@@ -295,6 +295,7 @@ everything a reader needs is in the article.
 | 298 | [When a Fast Guess Beats a Careful Read of the News](https://thethirdmoment.medium.com/when-a-fast-guess-beats-a-careful-read-of-the-news-f586cc89f51f) |
 | 299 | [Why One Bond Exchange Can Have Many Haircuts](https://thethirdmoment.medium.com/why-one-bond-exchange-can-have-many-haircuts-813f2d9bc6ca) |
 | 300 | [Why Hedging the Fuel Can Make a Renewable Diesel Plant Riskier](https://thethirdmoment.medium.com/why-hedging-the-fuel-can-make-a-renewable-diesel-plant-riskier-454773f1ce22) |
+| 301 | [When a Real Estate Developer Should Wait Before Building](https://thethirdmoment.medium.com/when-a-real-estate-developer-should-wait-before-building-c154a2b8a103) |
 | 307 | [Cash or Government Bonds in a Bank's Liquidity Buffer](https://thethirdmoment.medium.com/cash-or-government-bonds-in-a-banks-liquidity-buffer-90335841d1c4) |
 | 309 | [Why an Insurer Might Prefer a 6% Bond to an 8.4% Bond](https://thethirdmoment.medium.com/why-an-insurer-might-prefer-a-6-bond-to-an-8-4-bond-c93eb9a113a8) |
 | 339 | [Why a Bank Books a Gain When Its Own Credit Gets Worse](https://thethirdmoment.medium.com/why-a-bank-books-a-gain-when-its-own-credit-gets-worse-4c601c7eba42) |
