@@ -293,6 +293,7 @@ everything a reader needs is in the article.
 | 296 | [Why Ethanol Credits Can Jump Before the Blend Wall Is Reached](https://thethirdmoment.medium.com/why-ethanol-credits-can-jump-before-the-blend-wall-is-reached-af6b6d12521b) |
 | 297 | [Who Pays When a Private Fund Redeems at a Stale Price](https://thethirdmoment.medium.com/who-pays-when-a-private-fund-redeems-at-a-stale-price-186dc70f3f42) |
 | 298 | [When a Fast Guess Beats a Careful Read of the News](https://thethirdmoment.medium.com/when-a-fast-guess-beats-a-careful-read-of-the-news-f586cc89f51f) |
+| 299 | [Why One Bond Exchange Can Have Many Haircuts](https://thethirdmoment.medium.com/why-one-bond-exchange-can-have-many-haircuts-813f2d9bc6ca) |
 | 300 | [Why Hedging the Fuel Can Make a Renewable Diesel Plant Riskier](https://thethirdmoment.medium.com/why-hedging-the-fuel-can-make-a-renewable-diesel-plant-riskier-454773f1ce22) |
 | 307 | [Cash or Government Bonds in a Bank's Liquidity Buffer](https://thethirdmoment.medium.com/cash-or-government-bonds-in-a-banks-liquidity-buffer-90335841d1c4) |
 | 309 | [Why an Insurer Might Prefer a 6% Bond to an 8.4% Bond](https://thethirdmoment.medium.com/why-an-insurer-might-prefer-a-6-bond-to-an-8-4-bond-c93eb9a113a8) |
