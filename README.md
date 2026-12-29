@@ -309,3 +309,4 @@ everything a reader needs is in the article.
 | 341 | [The Internal Price That Makes a Losing Loan Look Profitable](https://thethirdmoment.medium.com/the-internal-price-that-makes-a-losing-loan-look-profitable-1d58a1e4d970) |
 | 342 | [How a Water Rights Trader Prices a Dry Year](https://thethirdmoment.medium.com/how-a-water-rights-trader-prices-a-dry-year-f39904035c7e) |
 | 343 | [What It Costs an Insurer When Annuity Customers Can Leave](https://thethirdmoment.medium.com/what-it-costs-an-insurer-when-annuity-customers-can-leave-a30317a253b4) |
+| 344 | [What It Costs to Sell New Shares Tonight or Over Six Months](https://thethirdmoment.medium.com/what-it-costs-to-sell-new-shares-tonight-or-over-six-months-352237b95ae1) |
