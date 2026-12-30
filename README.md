@@ -312,3 +312,4 @@ everything a reader needs is in the article.
 | 344 | [What It Costs to Sell New Shares Tonight or Over Six Months](https://thethirdmoment.medium.com/what-it-costs-to-sell-new-shares-tonight-or-over-six-months-352237b95ae1) |
 | 345 | [How Long Should a Bank Borrow Before a Funding Crisis](https://thethirdmoment.medium.com/how-long-should-a-bank-borrow-before-a-funding-crisis-446275efca56) |
 | 346 | [What It Costs to Borrow Metal for One Day in a Squeeze](https://thethirdmoment.medium.com/what-it-costs-to-borrow-metal-for-one-day-in-a-squeeze-8a4e1047f43e) |
+| 347 | [Why Insurance Reserves Get Revised for Years](https://thethirdmoment.medium.com/why-insurance-reserves-get-revised-for-years-d41fb70160d0) |
