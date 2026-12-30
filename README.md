@@ -320,3 +320,4 @@ everything a reader needs is in the article.
 | 353 | [Why Butane Makes Much of a Gasoline Blender's Profit](https://thethirdmoment.medium.com/why-butane-makes-much-of-a-gasoline-blenders-profit-2a92b8ce5056) |
 | 354 | [How Fast a Retirement Fund Should Move From Stocks to Bonds](https://thethirdmoment.medium.com/how-fast-a-retirement-fund-should-move-from-stocks-to-bonds-f874b85b1d4d) |
 | 355 | [When a Bond Is Worth More in Pieces](https://thethirdmoment.medium.com/when-a-bond-is-worth-more-in-pieces-6a96627c8045) |
+| 356 | [What the Front Crude Spread Says That the Oil Price Does Not](https://thethirdmoment.medium.com/what-the-front-crude-spread-says-that-the-oil-price-does-not-0f22d4a91530) |
