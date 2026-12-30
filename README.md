@@ -314,3 +314,4 @@ everything a reader needs is in the article.
 | 346 | [What It Costs to Borrow Metal for One Day in a Squeeze](https://thethirdmoment.medium.com/what-it-costs-to-borrow-metal-for-one-day-in-a-squeeze-8a4e1047f43e) |
 | 347 | [Why Insurance Reserves Get Revised for Years](https://thethirdmoment.medium.com/why-insurance-reserves-get-revised-for-years-d41fb70160d0) |
 | 348 | [How a Bank Decides Which Bonds to Post as Collateral](https://thethirdmoment.medium.com/how-a-bank-decides-which-bonds-to-post-as-collateral-61bb765ed5de) |
+| 350 | [Pricing Reinsurance When the Claims History Is Empty](https://thethirdmoment.medium.com/pricing-reinsurance-when-the-claims-history-is-empty-e962ec136954) |
