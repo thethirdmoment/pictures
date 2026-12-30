@@ -325,3 +325,4 @@ everything a reader needs is in the article.
 | 357 | [How Much of a Price Target Is the Discount Rate](https://thethirdmoment.medium.com/how-much-of-a-price-target-is-the-discount-rate-eedb1cac6f7c) |
 | 359 | [How a Copper Concentrates Trader Keeps a Thin Margin](https://thethirdmoment.medium.com/how-a-copper-concentrates-trader-keeps-a-thin-margin-20c675517fd2) |
 | 360 | [What a Year-End Stock Index Target Assumes](https://thethirdmoment.medium.com/what-a-year-end-stock-index-target-assumes-5cee542ea4d4) |
+| 361 | [How a Bank Splits Its Balance Sheet Between Trading Desks](https://thethirdmoment.medium.com/how-a-bank-splits-its-balance-sheet-between-trading-desks-34cd71d75d2f) |
