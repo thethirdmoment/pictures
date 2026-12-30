@@ -324,3 +324,4 @@ everything a reader needs is in the article.
 | 356 | [What the Front Crude Spread Says That the Oil Price Does Not](https://thethirdmoment.medium.com/what-the-front-crude-spread-says-that-the-oil-price-does-not-0f22d4a91530) |
 | 357 | [How Much of a Price Target Is the Discount Rate](https://thethirdmoment.medium.com/how-much-of-a-price-target-is-the-discount-rate-eedb1cac6f7c) |
 | 359 | [How a Copper Concentrates Trader Keeps a Thin Margin](https://thethirdmoment.medium.com/how-a-copper-concentrates-trader-keeps-a-thin-margin-20c675517fd2) |
+| 360 | [What a Year-End Stock Index Target Assumes](https://thethirdmoment.medium.com/what-a-year-end-stock-index-target-assumes-5cee542ea4d4) |
