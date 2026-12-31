@@ -328,3 +328,4 @@ everything a reader needs is in the article.
 | 361 | [How a Bank Splits Its Balance Sheet Between Trading Desks](https://thethirdmoment.medium.com/how-a-bank-splits-its-balance-sheet-between-trading-desks-34cd71d75d2f) |
 | 362 | [Why High-Grade Iron Ore Is Worth More When Steel Mills Do Well](https://thethirdmoment.medium.com/why-high-grade-iron-ore-is-worth-more-when-steel-mills-do-well-c6fdc6df60d6) |
 | 363 | [What an Insurer Charges to Take Over a Pension Plan](https://thethirdmoment.medium.com/what-an-insurer-charges-to-take-over-a-pension-plan-c9e7c33c84b5) |
+| 364 | [How a VWAP Algorithm Guesses the Day's Volume](https://thethirdmoment.medium.com/how-a-vwap-algorithm-guesses-the-days-volume-7c33109546fa) |
