@@ -326,3 +326,4 @@ everything a reader needs is in the article.
 | 359 | [How a Copper Concentrates Trader Keeps a Thin Margin](https://thethirdmoment.medium.com/how-a-copper-concentrates-trader-keeps-a-thin-margin-20c675517fd2) |
 | 360 | [What a Year-End Stock Index Target Assumes](https://thethirdmoment.medium.com/what-a-year-end-stock-index-target-assumes-5cee542ea4d4) |
 | 361 | [How a Bank Splits Its Balance Sheet Between Trading Desks](https://thethirdmoment.medium.com/how-a-bank-splits-its-balance-sheet-between-trading-desks-34cd71d75d2f) |
+| 362 | [Why High-Grade Iron Ore Is Worth More When Steel Mills Do Well](https://thethirdmoment.medium.com/why-high-grade-iron-ore-is-worth-more-when-steel-mills-do-well-c6fdc6df60d6) |
