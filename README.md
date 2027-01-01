@@ -340,3 +340,4 @@ everything a reader needs is in the article.
 | 374 | [Why a Costly Broker Can Look Good Against VWAP](https://thethirdmoment.medium.com/why-a-costly-broker-can-look-good-against-vwap-016b8f4bfaf7) |
 | 375 | [How a Gold Streaming Financier Makes and Loses Money](https://thethirdmoment.medium.com/how-a-gold-streaming-financier-makes-and-loses-money-67a935ac9106) |
 | 376 | [Why a Good Default Model Can Predict the Wrong Number of Defaults](https://thethirdmoment.medium.com/why-a-good-default-model-can-predict-the-wrong-number-of-defaults-532c3c9975d7) |
+| 377 | [How Much Evidence Should Move an Algo Wheel](https://thethirdmoment.medium.com/how-much-evidence-should-move-an-algo-wheel-f46939bb8c29) |
