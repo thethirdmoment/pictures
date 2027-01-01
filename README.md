@@ -337,3 +337,4 @@ everything a reader needs is in the article.
 | 370 | [How Much Risk Should an Insurer Keep Before Reinsurance Pays?](https://thethirdmoment.medium.com/how-much-risk-should-an-insurer-keep-before-reinsurance-pays-28e009b666bf) |
 | 372 | [How a Bank Charges a Client for the Capital Behind a Swap](https://thethirdmoment.medium.com/how-a-bank-charges-a-client-for-the-capital-behind-a-swap-99c9ba8615cc) |
 | 373 | [How to Hedge Lithium When the Futures Market Is Thin](https://thethirdmoment.medium.com/how-to-hedge-lithium-when-the-futures-market-is-thin-4e0658a76732) |
+| 374 | [Why a Costly Broker Can Look Good Against VWAP](https://thethirdmoment.medium.com/why-a-costly-broker-can-look-good-against-vwap-016b8f4bfaf7) |
