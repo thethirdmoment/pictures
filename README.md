@@ -344,3 +344,4 @@ everything a reader needs is in the article.
 | 377 | [How Much Evidence Should Move an Algo Wheel](https://thethirdmoment.medium.com/how-much-evidence-should-move-an-algo-wheel-f46939bb8c29) |
 | 378 | [When Your Counterparty Fails Just as It Owes You Most](https://thethirdmoment.medium.com/when-your-counterparty-fails-just-as-it-owes-you-most-9b526dabaaeb) |
 | 379 | [How a Platinum Metals Recycler Hedges Metal It Cannot Yet Measure](https://thethirdmoment.medium.com/how-a-platinum-metals-recycler-hedges-metal-it-cannot-yet-measure-97e9cb1adc14) |
+| 382 | [How a Bank Limits What One Client Could Owe It](https://thethirdmoment.medium.com/how-a-bank-limits-what-one-client-could-owe-it-03140a6e1134) |
