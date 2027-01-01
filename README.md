@@ -333,3 +333,4 @@ everything a reader needs is in the article.
 | 366 | [What a Gold Miner Risks When It Sells Gold It Has Not Mined](https://thethirdmoment.medium.com/what-a-gold-miner-risks-when-it-sells-gold-it-has-not-mined-5987f6ff6782) |
 | 367 | [Why Two Hurricane Models Disagree About the Same Houses](https://thethirdmoment.medium.com/why-two-hurricane-models-disagree-about-the-same-houses-b2761d84844e) |
 | 368 | [How Much of a Large Order's Price Push Fades After It Ends](https://thethirdmoment.medium.com/how-much-of-a-large-orders-price-push-fades-after-it-ends-1455d9de4abd) |
+| 369 | [What a Smelter Gains When Its Power Price Follows Aluminium](https://thethirdmoment.medium.com/what-a-smelter-gains-when-its-power-price-follows-aluminium-0f5fe8d6d13c) |
