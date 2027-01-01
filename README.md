@@ -335,6 +335,7 @@ everything a reader needs is in the article.
 | 368 | [How Much of a Large Order's Price Push Fades After It Ends](https://thethirdmoment.medium.com/how-much-of-a-large-orders-price-push-fades-after-it-ends-1455d9de4abd) |
 | 369 | [What a Smelter Gains When Its Power Price Follows Aluminium](https://thethirdmoment.medium.com/what-a-smelter-gains-when-its-power-price-follows-aluminium-0f5fe8d6d13c) |
 | 370 | [How Much Risk Should an Insurer Keep Before Reinsurance Pays?](https://thethirdmoment.medium.com/how-much-risk-should-an-insurer-keep-before-reinsurance-pays-28e009b666bf) |
+| 371 | [When Waiting in the Queue Costs More Than Crossing the Spread](https://thethirdmoment.medium.com/when-waiting-in-the-queue-costs-more-than-crossing-the-spread-91460871f415) |
 | 372 | [How a Bank Charges a Client for the Capital Behind a Swap](https://thethirdmoment.medium.com/how-a-bank-charges-a-client-for-the-capital-behind-a-swap-99c9ba8615cc) |
 | 373 | [How to Hedge Lithium When the Futures Market Is Thin](https://thethirdmoment.medium.com/how-to-hedge-lithium-when-the-futures-market-is-thin-4e0658a76732) |
 | 374 | [Why a Costly Broker Can Look Good Against VWAP](https://thethirdmoment.medium.com/why-a-costly-broker-can-look-good-against-vwap-016b8f4bfaf7) |
