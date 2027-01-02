@@ -346,3 +346,4 @@ everything a reader needs is in the article.
 | 379 | [How a Platinum Metals Recycler Hedges Metal It Cannot Yet Measure](https://thethirdmoment.medium.com/how-a-platinum-metals-recycler-hedges-metal-it-cannot-yet-measure-97e9cb1adc14) |
 | 382 | [How a Bank Limits What One Client Could Owe It](https://thethirdmoment.medium.com/how-a-bank-limits-what-one-client-could-owe-it-03140a6e1134) |
 | 383 | [How Uranium Contracts Split Price Risk Between Miner and Utility](https://thethirdmoment.medium.com/how-uranium-contracts-split-price-risk-between-miner-and-utility-2543eef071cb) |
+| 384 | [How a Bank Stress Test Turns a Recession Into One Number](https://thethirdmoment.medium.com/how-a-bank-stress-test-turns-a-recession-into-one-number-9dcbac76f3b9) |
