@@ -347,3 +347,4 @@ everything a reader needs is in the article.
 | 382 | [How a Bank Limits What One Client Could Owe It](https://thethirdmoment.medium.com/how-a-bank-limits-what-one-client-could-owe-it-03140a6e1134) |
 | 383 | [How Uranium Contracts Split Price Risk Between Miner and Utility](https://thethirdmoment.medium.com/how-uranium-contracts-split-price-risk-between-miner-and-utility-2543eef071cb) |
 | 384 | [How a Bank Stress Test Turns a Recession Into One Number](https://thethirdmoment.medium.com/how-a-bank-stress-test-turns-a-recession-into-one-number-9dcbac76f3b9) |
+| 385 | [When an Equity Sales Trader Beats the Algorithm](https://thethirdmoment.medium.com/when-an-equity-sales-trader-beats-the-algorithm-4a43824a1767) |
